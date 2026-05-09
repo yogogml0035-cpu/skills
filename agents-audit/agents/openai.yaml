@@ -1,7 +1,7 @@
 interface:
   display_name: "Agents Audit"
-  short_description: "中文多智能体代码审查，自动创建 Issue、修复、PR 与合并"
-  default_prompt: "使用 $agents-audit 对当前仓库执行中文多智能体审查，创建 Issue、修复、PR，并在门禁通过后合并本次 PR。"
+  short_description: "中文高自动化代码审查，强制 e2e 截图验收并合并"
+  default_prompt: "使用 $agents-audit 对当前仓库执行中文高自动化审查，自动修复依赖和配置问题，创建 Issue/PR，运行本地验证和严格 e2e 网页截图验收后默认合并；不要等待或处理远端 CI/CD。"
 
 policy:
   allow_implicit_invocation: false
