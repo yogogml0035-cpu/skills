@@ -1,4 +1,0 @@
-interface:
-  display_name: "Agents-audit-plan"
-  short_description: "中文多智能体审查计划，创建 Issue、修复并提交 PR"
-  default_prompt: "使用 $agents-audit-plan 对当前仓库执行中文多智能体代码审查计划，创建 Issue、修复并提交 PR。"

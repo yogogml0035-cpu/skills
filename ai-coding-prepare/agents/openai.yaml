@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 编码准备"
+  short_description: "按顺序生成 PRD、计划和 Ralph JSON 文件"
+  default_prompt: "使用 $ai-coding-prepare 将已对齐的中文需求生成 PRD、plan.md、prd.json 和 Ralph 运行命令。"

@@ -1,0 +1,140 @@
+# Gate 集成与 MCP 路由
+
+## 来源基础
+
+Gate for AI 通过 MCP 和模块化 Skills 给 Agent 提供 CEX、DEX、Wallet、News、Info 能力。README_ZH 描述的核心端点包括：
+
+- `/mcp`：公开行情数据，无需认证，覆盖现货、合约、期权、交割、理财、Alpha 等公开市场数据。
+- `/mcp/exchange`：CEX 交易与账户，OAuth2，覆盖现货/合约/钱包/统一账户/理财等私有能力。
+- `/mcp/dex`：DEX 钱包与 Swap，Google OAuth，覆盖链上钱包、Swap、代币信息和多链市场数据。
+- `/mcp/info`：币种信息、市场快照、技术分析、链上数据、合规检查，无需认证。
+- `/mcp/news`：新闻搜索、交易所公告、社交情绪，无需认证。
+- `gate-exchange-tradfi`：Gate TradFi 查询和交易，适合 XAU、外汇、商品等传统金融品种；读写操作必须遵守该 skill 的确认规则。
+
+完整文档见 `https://github.com/gate/gate-for-ai/blob/main/README_ZH.md`。
+
+## 基本原则
+
+- K哥分析先要事实层。凡是“当前、现在、最新、实时、资金费率、新闻、情绪、链上、深度”都先查 Gate。
+- 优先使用已安装的 Gate skill，因为它们包含 preflight、降级、认证和安全规则。
+- 只有在目标 Gate skill 进入 MCP fallback 或本环境直接暴露 MCP 工具时，才直接调用 MCP 工具。
+- 不要求用户在聊天里粘贴 API Key、Secret、OAuth token、私钥或助记词。
+- 读操作可以直接执行；写操作、交易、转账、签名、授权必须由对应 Gate skill 处理并进行明确确认。
+
+## 证据包配方
+
+### 1. K线/截图 + 当前交易计划
+
+优先组合：
+
+1. `gate-info-research` 的 `trend` 或 `single_coin` 路径，获取市场快照、多周期技术、K线/指标。
+2. `gate-exchange-marketanalysis` 的技术/盘口场景，获取深度、资金费率、流动性、滑点或清算线索。
+3. 若用户问“为什么涨跌/有没有消息”，加 `gate-news-intel`。
+
+最低证据：现价、24h变化、K线周期、支撑阻力、多周期方向。缺任一关键项时降置信。
+
+### 2. 合约多空计划
+
+优先组合：
+
+1. `gate-exchange-marketanalysis`：资金费率、深度、流动性、挤仓/爆仓、基差。
+2. `gate-info-research`：技术分析和 K线历史。
+3. 用户问自己的持仓/仓位/止盈止损/减仓/平仓/反手时，先执行下面的“账户持仓证据包”，不要先向用户索要持仓。
+
+输出时必须额外写：资金费率拥挤方向、插针风险、强平/止损距离提醒。
+
+### 2.5 账户持仓证据包
+
+适用于“我的持仓怎么办”“要不要减仓/止损/止盈”“帮我处理仓位”“推保护”“平仓/反手吗”等请求。
+
+强制顺序：
+
+1. 先读并遵守目标 Gate skill 的 `SKILL.md` 和 runtime rules；只用其允许的只读命令，不要求用户在聊天里粘贴 API Key、Secret、OAuth token、私钥或助记词。
+2. 先查账户侧真实持仓，再做 K哥框架判断。默认路由：
+   - 总资产/币种余额/现货或统一账户：`gate-exchange-assets`，常用只读命令包括 `gate-cli cex wallet balance total`、`gate-cli cex spot account get`、`gate-cli cex unified account get`。
+   - USDT 永续持仓：`gate-exchange-futures`，先用 `gate-cli cex futures account get` 判断 `position_mode`，再按该 skill 的规则用 `gate-cli cex futures position list`、`gate-cli cex futures position get-dual` 或 `gate-cli cex futures position get` 查询持仓。
+   - 现货委托/复杂现货加合约组合：`gate-exchange-spot` 或 `gate-exchange-trading`。
+   - TradFi/XAU 持仓：`gate-exchange-tradfi`。
+3. 同时补市场侧证据：现价、多周期技术、资金费率、深度/流动性；持仓处理不能只看账户浮盈浮亏。
+4. 用户没有说明币种时，先用账户查询找出非零持仓；若有多笔持仓，只列出与问题相关或风险最高的 1-3 笔，并请用户选择要处理哪一笔。
+5. 只有在 CLI/MCP 未安装、未认证、权限不足、查询失败，或用户明确说不要查账户时，才问用户补方向、入场价、数量、杠杆、市场类型中的最关键一项。
+
+持仓快照最少包含：
+
+| 类型 | 必要字段 |
+|---|---|
+| 现货/统一账户 | 币种、可用/冻结、估值、账户类型 |
+| 合约 | 合约、方向、数量、入场均价、标记/最新价、未实现盈亏、杠杆、保证金模式、强平价、保证金/风险率 |
+| 委托/条件单 | 合约/交易对、方向、触发价/委托价、数量、reduce-only/止盈止损含义 |
+
+输出时只展示交易决策必要字段；不要复述无关资产、完整账户分布或敏感标识。
+
+### 3. 新闻驱动和事件归因
+
+用 `gate-news-intel`，事实和社区观点分开：
+
+- 事实：新闻、公告、交易所事件、时间线。
+- 社区：X/UGC/Reddit/YouTube/情绪指数，必须标注来源类型。
+- 交易结论只能说“可能影响哪类结构”，不能直接把新闻当买卖信号。
+
+### 4. DEX/链上代币
+
+优先组合：
+
+1. `gate-dex-market`：DEX K线、流动性、交易统计、代币信息、风险审计。
+2. `gate-info-risk`：合约/代币安全、税费、持币集中度。
+3. `gate-info-web3`：地址、聪明钱、链上活动、TVL。
+
+低流动性、未审计、持币集中、税费异常时，默认不给激进入场计划。
+
+### 5. XAU / TradFi 黄金计划
+
+优先组合：
+
+1. `gate-exchange-tradfi`：查询 XAU/XAUUSD/XAUTUSDT 可用品种、ticker、K线、合约规格、最小下单量和交易限制。
+2. `gate-news-intel`：宏观、美元、美债、地缘、央行增持相关事件。
+3. `gate-info-research` 或可用公开行情：辅助检查与 BTC、ETH、美股的风险偏好联动。
+
+输出时必须额外写：美元/美债线索、宏观叙事是否支持、交易时段/合约规格是否明确、是否作为加密仓位对冲。若用户要求真实下单，路由 `gate-exchange-tradfi` 并二次确认。
+
+### 6. DOGE / 大市值情绪资产
+
+优先组合：
+
+1. `gate-info-research`：DOGE 市场快照、多周期技术、K线。
+2. `gate-exchange-marketanalysis`：资金费率、深度、流动性、滑点、挤仓风险。
+3. `gate-news-intel`：社交情绪、交易所公告、突发催化。
+
+输出时必须额外写：BTC 是否支持、DOGE/BTC 或相对强弱、社交情绪是否拥挤、资金费率是否过热。DOGE 在 K哥原始材料中覆盖少，默认置信度下调一档。
+
+## 直接 MCP fallback 工具提示
+
+如果 Gate skill 指示走 legacy MCP fallback，常见只读工具包括：
+
+- Info：`info_marketsnapshot_get_market_snapshot`
+- Info：`info_markettrend_get_kline`
+- Info：`info_markettrend_get_indicator_history`
+- Info：`info_markettrend_get_technical_analysis`
+- Info：`info_coin_get_coin_info`
+- News：`news_feed_search_news`
+- News：`news_feed_get_social_sentiment`
+
+只调用目标 Gate skill 明确列出的 MCP 工具，不因为工具列表存在就越权调用。
+
+## 数据合成标准
+
+| 数据 | 用途 | 输出要求 |
+|---|---|---|
+| 市场快照 | 现价、涨跌、成交量、市值、情绪 | 写入“Gate 数据摘要” |
+| K线/指标 | 支撑阻力、RSI、MACD、均线、多周期信号 | 写入“技术证据” |
+| 深度/资金费率 | 拥挤交易、流动性和插针风险 | 写入“合约/盘口证据” |
+| 新闻/公告 | 解释异动、识别催化 | 与社区观点分开 |
+| 链上/风险 | 安全性、持币集中、聪明钱 | 影响是否给交易计划 |
+| TradFi/XAU | 黄金价格、合约规格、美元/美债/宏观线索 | 写入“XAU/宏观证据” |
+
+## 降级口径
+
+- 公开行情成功、新闻失败：继续分析，新闻部分写“暂无 Gate News 数据”。
+- 技术数据失败、只有新闻：不能给高置信交易计划，只能给事件影响和需要观察的技术触发。
+- Gate 全部不可用：明确“本次没有 Gate 实时数据”，基于截图/用户数据低置信分析。
+- 用户要求继续但数据缺失：给“条件清单”，例如“等 Gate 可用后先确认 X/Y/Z”。

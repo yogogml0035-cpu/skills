@@ -1,0 +1,5 @@
+interface:
+  display_name: AI Coded Project Study
+  short_description: Help beginners understand and control AI-generated codebases.
+  icon: book-open
+  brand_color: '#3B82F6'

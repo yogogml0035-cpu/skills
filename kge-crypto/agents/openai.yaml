@@ -1,0 +1,4 @@
+interface:
+  display_name: "K哥 Crypto"
+  short_description: "融合 K哥交易精髓、Gate 实时数据和账户持仓只读查询的中文交易计划系统"
+  default_prompt: "使用 $kge-crypto 结合 Gate 实时行情、账户持仓只读查询和 K哥四层判断协议分析 BTC/ETH/SOL/XAU/ZEC/DOGE，并用中文给出现货或合约的条件化处理计划。"

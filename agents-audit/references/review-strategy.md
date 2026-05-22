@@ -48,8 +48,7 @@ rg --files \
 
 查找依赖风险：
 
-- GitHub Dependabot open alerts。
-- 适用包管理器的本地审计输出。
+- 适用包管理器的本地审计输出；禁止读取 GitHub Dependabot open alerts 或 GitHub security alerts API。
 - manifest 和 lockfile 不一致。
 - 直接依赖、传递依赖、父依赖升级路径和 override 修复路径。
 - 不维护依赖、替代包、破坏性升级、弃用配置清理和验证策略。
@@ -74,4 +73,4 @@ rg --files \
 验收标准: 能证明修复完成的测试或检查
 ```
 
-同一根因的多个位置合并为一条发现，并列出全部位置。网页端或浏览器可访问产品表面的发现，验收标准必须包含严格 e2e 和截图证据要求，截图保存到当前审计目录的 `e2e-playwright/`。不要把依赖兼容风险、override、弃用配置清理或可验证升级标为 BLOCK；BLOCK 只用于法律/合规、缺必要权限或凭证、不可逆生产操作、真实用户数据修改、无法获得验证环境。
+同一根因的多个位置合并为一条发现，并列出全部位置。网页端或浏览器可访问产品表面的发现，验收标准必须包含浏览器验证分层：先用 Chrome DevTools MCP 探路受影响流程、console、network 和截图；再用 Playwright spec 固化稳定断言，例如登录跳转、角色按钮、接口返回后的 UI 状态变化和错误态消失；截图、trace 或 report 保存到当前审计目录的 `e2e-playwright/`。DevTools 证据只能帮助定位，不能替代 Playwright 门禁。不要把依赖兼容风险、override、弃用配置清理或可验证升级标为 BLOCK；BLOCK 只用于法律/合规、缺必要权限或凭证、不可逆生产操作、真实用户数据修改、无法获得验证环境。
