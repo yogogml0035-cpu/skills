@@ -1,5 +1,7 @@
 # 中文输出模板
 
+历史喊单、群消息或笔记无锚点复盘优先使用 `replay-template.md`。本文件保留常规行情、持仓和简化复盘模板；涉及规则沉淀时必须补 `anti-anchor-checklist.md` 自检。
+
 ## 标准行情分析模板
 
 ```markdown
@@ -7,7 +9,7 @@
 
 - 方向：[偏多 / 偏空 / 震荡 / 观望]
 - 周期：[短线 / 波段 / 中线]
-- 标的/市场：[BTC/ETH/SOL/XAU/ZEC/DOGE]，[现货/合约/DEX/TradFi]
+- 标的/市场：[BTC/ETH/SOL/XAU/ZEC/DOGE/HYPE]，[现货/合约/DEX/TradFi]
 - 置信度：[高 / 中 / 低]
 - 一句话：[先定性质，再说能不能做]
 
@@ -282,7 +284,7 @@
 ## 先说能不能开
 
 - 决策：[不做 / 激进左侧头仓 / 等右侧确认]
-- 标的/市场：[BTC/ETH/SOL/XAU/ZEC/DOGE]，[现货/合约/DEX/TradFi]
+- 标的/市场：[BTC/ETH/SOL/XAU/ZEC/DOGE/HYPE]，[现货/合约/DEX/TradFi]
 - 周期：[短线 / 波段 / 中线]
 - 核心原因：
 
