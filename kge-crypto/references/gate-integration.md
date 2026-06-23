@@ -61,8 +61,11 @@ Gate for AI 通过 MCP 和模块化 Skills 给 Agent 提供 CEX、DEX、Wallet�
 1. 先从原始材料识别交易对、时间、时区、市场类型、图片周期和置信度。
 2. 时间窗口不完整时，记录“跳过：时间窗口不足”，不要用当前行情或猜测日期代替。
 3. 周期组合按 `multi-timeframe-framework.md` 决定；默认周线/日线/4H/1H，15m/5m 只有任务明确时加入。
-4. 每次调用都记录 window_id、symbol、timeframe、data_role、start_time、end_time、source、status、notes。
-5. 输出时把 Gate 原始数值压缩为结构证据，禁止把具体历史价位写成未来规则。
+4. 图表若只给出 `decision_time`、`symbol` 和 `image_timeframe`，但完整横轴起止不清，允许围绕 `decision_time` 主动选取背景窗口、结构窗口和验证窗口；这些 `start_time/end_time` 是复盘窗口，不是图片原生事实。
+5. 优先使用 `gate-cli info markettrend get-kline` 或对应 Gate skill 的历史 K 线接口；若该路由返回空集，但公开市场 K 线仍可查，降级到 `gate-cli cex spot market candlesticks --pair XXX` 或 `gate-cli cex futures market candlesticks --contract XXX --settle usdt`。source/notes 必须写 `Gate CLI fallback (cex candlesticks)`。
+6. 图片标题、浏览器页签、交易所角标若提示“永续/合约”，优先按 futures 取数；若只写 `BTC/USDT` 但市场类型不清，允许并行检查 spot/futures 最近一组已收线，再选择更贴近图片的一组，并在 notes 写“市场类型中置信/待确认”。
+7. 每次调用都记录 window_id、symbol、timeframe、data_role、start_time、end_time、source、status、notes。
+8. 输出时把 Gate 原始数值压缩为结构证据，禁止把具体历史价位写成未来规则。
 
 ### 2. 合约多空计划
 
@@ -180,4 +183,5 @@ Gate for AI 通过 MCP 和模块化 Skills 给 Agent 提供 CEX、DEX、Wallet�
 - 公开行情成功、新闻失败：继续分析，新闻部分写“暂无 Gate News 数据”。
 - 技术数据失败、只有新闻：不能给高置信交易计划，只能给事件影响和需要观察的技术触发。
 - Gate 全部不可用：明确“本次没有 Gate 实时数据”，基于截图/用户数据低置信分析。
+- `info markettrend get-kline` 空集但 `cex ... candlesticks` 成功：继续复盘，但明确这是 `Gate CLI fallback (cex candlesticks)`，并说明缺少资金费率/持仓量等补充维度。
 - 用户要求继续但数据缺失：给“条件清单”，例如“等 Gate 可用后先确认 X/Y/Z”。
