@@ -63,9 +63,10 @@ Gate for AI 通过 MCP 和模块化 Skills 给 Agent 提供 CEX、DEX、Wallet�
 3. 周期组合按 `multi-timeframe-framework.md` 决定；默认周线/日线/4H/1H，15m/5m 只有任务明确时加入。
 4. 图表若只给出 `decision_time`、`symbol` 和 `image_timeframe`，但完整横轴起止不清，允许围绕 `decision_time` 主动选取背景窗口、结构窗口和验证窗口；这些 `start_time/end_time` 是复盘窗口，不是图片原生事实。
 5. 优先使用 `gate-cli info markettrend get-kline` 或对应 Gate skill 的历史 K 线接口；若该路由返回空集，但公开市场 K 线仍可查，降级到 `gate-cli cex spot market candlesticks --pair XXX` 或 `gate-cli cex futures market candlesticks --contract XXX --settle usdt`。source/notes 必须写 `Gate CLI fallback (cex candlesticks)`。
-6. 图片标题、浏览器页签、交易所角标若提示“永续/合约”，优先按 futures 取数；若只写 `BTC/USDT` 但市场类型不清，允许并行检查 spot/futures 最近一组已收线，再选择更贴近图片的一组，并在 notes 写“市场类型中置信/待确认”。
-7. 每次调用都记录 window_id、symbol、timeframe、data_role、start_time、end_time、source、status、notes。
-8. 输出时把 Gate 原始数值压缩为结构证据，禁止把具体历史价位写成未来规则。
+6. `cex ... candlesticks` 的 `7d` / `30d` 只是固定天数分桶，不保证和交易所 UI 的 `周K` / `月K` 起始锚点一致。图片明确显示 `周K` / `月K` 时，不得把 `7d` / `30d` 直接冒充成同一根高周期 K 线；优先保留图片原生高周期事实，或用 1d 数据自行解释背景，并在 notes 写明“CLI fallback 周/月锚点不完全对齐”。
+7. 图片标题、浏览器页签、交易所角标若提示“永续/合约”，优先按 futures 取数；若只写 `BTC/USDT` 但市场类型不清，允许并行检查 spot/futures 最近一组已收线，再选择更贴近图片的一组，并在 notes 写“市场类型中置信/待确认”。
+8. 每次调用都记录 window_id、symbol、timeframe、data_role、start_time、end_time、source、status、notes。
+9. 输出时把 Gate 原始数值压缩为结构证据，禁止把具体历史价位写成未来规则。
 
 ### 2. 合约多空计划
 
