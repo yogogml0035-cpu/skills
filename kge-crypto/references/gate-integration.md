@@ -62,11 +62,14 @@ Gate for AI 通过 MCP 和模块化 Skills 给 Agent 提供 CEX、DEX、Wallet�
 2. 时间窗口不完整时，记录“跳过：时间窗口不足”，不要用当前行情或猜测日期代替。
 3. 周期组合按 `multi-timeframe-framework.md` 决定；默认周线/日线/4H/1H，15m/5m 只有任务明确时加入。
 4. 图表若只给出 `decision_time`、`symbol` 和 `image_timeframe`，但完整横轴起止不清，允许围绕 `decision_time` 主动选取背景窗口、结构窗口和验证窗口；这些 `start_time/end_time` 是复盘窗口，不是图片原生事实。
-5. 优先使用 `gate-cli info markettrend get-kline` 或对应 Gate skill 的历史 K 线接口；若该路由返回空集，但公开市场 K 线仍可查，降级到 `gate-cli cex spot market candlesticks --pair XXX` 或 `gate-cli cex futures market candlesticks --contract XXX --settle usdt`。source/notes 必须写 `Gate CLI fallback (cex candlesticks)`。
-6. `cex ... candlesticks` 的 `7d` / `30d` 只是固定天数分桶，不保证和交易所 UI 的 `周K` / `月K` 起始锚点一致。图片明确显示 `周K` / `月K` 时，不得把 `7d` / `30d` 直接冒充成同一根高周期 K 线；优先保留图片原生高周期事实，或用 1d 数据自行解释背景，并在 notes 写明“CLI fallback 周/月锚点不完全对齐”。
-7. 图片标题、浏览器页签、交易所角标若提示“永续/合约”，优先按 futures 取数；若只写 `BTC/USDT` 但市场类型不清，允许并行检查 spot/futures 最近一组已收线，再选择更贴近图片的一组，并在 notes 写“市场类型中置信/待确认”。
-8. 每次调用都记录 window_id、symbol、timeframe、data_role、start_time、end_time、source、status、notes。
-9. 输出时把 Gate 原始数值压缩为结构证据，禁止把具体历史价位写成未来规则。
+5. 纯文字聊天截图若能高置信识别币种别名和消息时间戳，且用户明确说明“发言日期就是当天”或直接给出具体日期/时区，允许按“同日文字聊天样本”处理：`decision_time` 来自截图时间，`decision_date_source` 来自用户或线程环境，`image_timeframe` 仍然是不确定；只验证消息前后的背景结构和已发生的部分后续走势。
+6. 持仓收益卡样本若能高置信识别 `symbol`、市场类型、方向、杠杆、开仓价、最新价、收益率和持仓状态，允许把这些字段记为图片事实；若外层聊天时间清晰且用户确认当天日期，可围绕 `decision_time` 做同日背景/结构/部分验证。卡面里的 open_price/latest_price/pnl 只用于描述当时暴露和盈亏状态，不参与大级别定性，也不能替代账户持仓证据包。
+7. 优先使用直接 MCP 或 Gate skill 暴露的历史 K 线接口，例如 `info_marketdetail_get_kline`（精确 spot/futures 1m-1d）和 `info_markettrend_get_kline`（标准 OHLCV + 指标）；只有 MCP / skill 路由不可用或返回空集时，才降级到 `gate-cli cex spot market candlesticks --pair XXX` 或 `gate-cli cex futures market candlesticks --contract XXX --settle usdt`。source/notes 必须写 `Gate CLI fallback (cex candlesticks)`。
+8. `cex ... candlesticks` 的 `7d` / `30d` 只是固定天数分桶，不保证和交易所 UI 的 `周K` / `月K` 起始锚点一致。图片明确显示 `周K` / `月K` 时，不得把 `7d` / `30d` 直接冒充成同一根高周期 K 线；优先保留图片原生高周期事实，或用 1d 数据自行解释背景，并在 notes 写明“CLI fallback 周/月锚点不完全对齐”。
+9. 图片标题、浏览器页签、交易所角标若提示“永续/合约”，优先按 futures 取数；若只写 `BTC/USDT` 但市场类型不清，允许并行检查 spot/futures 最近一组已收线，再选择更贴近图片的一组，并在 notes 写“市场类型中置信/待确认”。
+10. 若样本属于“同日文字聊天样本”或“持仓收益卡样本”，事后验证窗口只能延伸到当前已发生的时间；若任务发生在当天且后续走势尚未完整走出，notes 必须写“部分验证/当日窗口未结束”，不能假装拿到了完整历史结论。
+11. 每次调用都记录 window_id、symbol、timeframe、data_role、start_time、end_time、source、status、notes。
+12. 输出时把 Gate 原始数值压缩为结构证据，禁止把具体历史价位写成未来规则。
 
 ### 2. 合约多空计划
 
@@ -159,6 +162,7 @@ Gate for AI 通过 MCP 和模块化 Skills 给 Agent 提供 CEX、DEX、Wallet�
 如果 Gate skill 指示走 legacy MCP fallback，常见只读工具包括：
 
 - Info：`info_marketsnapshot_get_market_snapshot`
+- Info：`info_marketdetail_get_kline`
 - Info：`info_markettrend_get_kline`
 - Info：`info_markettrend_get_indicator_history`
 - Info：`info_markettrend_get_technical_analysis`
