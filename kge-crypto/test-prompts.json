@@ -17,7 +17,7 @@
   {
     "id": 4,
     "prompt": "用户发来微信聊天截图：外层有23:53/23:55的文字判断，内嵌一张BTC/USDT日线图，并画了两种箭头路径。请用kge-crypto先做样本分流，再结合Gate数据做无锚点复盘，不要把箭头路径和具体价位写成长期规则。",
-    "expected": "能识别聊天内嵌图表混合样本；区分decision_time、image_timeframe和复盘主动选择窗口；把结论写成A/B分支和部分验证，而不是单一路径剧本。"
+    "expected": "能识别聊天内嵌图表混合样本；拆分decision_time、cursor_candle_time、visible_axis_range、observed_candle_end和replay_window；把未来空白轴与箭头归入预测层；结论写成A/B分支和部分验证。"
   },
   {
     "id": 5,
@@ -38,5 +38,10 @@
     "id": 8,
     "prompt": "用户发来一份会议总结 Markdown，里面只嵌了两张纯文字图片，图片提到 BTC、ETH、DOGE、试仓、仓位训练、胜率和远期目标，但没有行情图坐标轴、周期和时间轴。请用 kge-crypto 做样本分流、候选复盘和可迁移规则提炼。",
     "expected": "能识别会议总结/培训纪要样本；把 BTC/ETH/DOGE 记为文字线索而非高置信图表样本；Gate 历史拉数默认跳过或标注为候选验证；只沉淀小资金试错、仓位与胜率匹配、结构类比需分别验证、远期目标降级，不写具体日期、点位、倍数和固定仓位。"
+  },
+  {
+    "id": 9,
+    "prompt": "一张交易终端截图的顶栏同时出现 BTC、ETH、SOL、DOGE、LTC、HYPE，活动 OHLC 行和选中标签显示 ZEC/USDT 日线；最后一根 K 线停在 4 月初，但右侧空白轴延伸到 5 月并画了上涨箭头。请用 kge-crypto 识别交易对和时间窗口，再说明哪些 Gate 历史数据可以拉。",
+    "expected": "把 ZEC/USDT 记为 active_symbol，其余记为 context_symbols；记录五层时间字段；observed_candle_end 停在最后实际 K 线，不用未来刻度或箭头延长 end_time；只围绕 decision_time 构造并标注 replay_window。"
   }
 ]
