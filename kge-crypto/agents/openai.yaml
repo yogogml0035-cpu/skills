@@ -1,4 +1,4 @@
 interface:
   display_name: "K哥 Crypto"
-  short_description: "融合 K哥交易精髓、Gate 证据优先和无锚点复盘的中文交易计划系统"
-  default_prompt: "使用 $kge-crypto 时，先按样本类型分流，再获取与任务直接相关的 Gate 证据，结合账户持仓只读查询、笔记周期统计和 K哥四层判断协议，用中文给出现货、白名单合约或历史复盘的条件化处理计划。"
+  short_description: "还原决策时点，分开审计方向判断与交易资格"
+  default_prompt: "使用 $kge-crypto 先锁定当时可见证据，再用中文分别判断方向依据、交易资格与失效条件。"
