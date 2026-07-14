@@ -54,6 +54,7 @@ Gate for AI 通过 MCP 和模块化 Skills 给 Agent 提供 CEX、DEX、Wallet�
 | 数据角色 | 用途 | 边界 |
 |---|---|---|
 | 当时可见数据 | 还原当时能看到的大级别性质、4H/1H 结构、量能和同步性 | 只能包含决策节点之前和当时的数据 |
+| 决策时未收线 | 保留截点所在 K 线或正在形成的资金费率/指标观察 | 单列为 `partial_at_decision`，只能低置信描述，不得冒充已收线确认 |
 | 事后验证数据 | 验证入场、加仓、止盈、失效或观望逻辑后来是否被市场验证 | 只能用于验证，不能倒灌为当时判断理由 |
 
 执行顺序：
@@ -65,12 +66,18 @@ Gate for AI 通过 MCP 和模块化 Skills 给 Agent 提供 CEX、DEX、Wallet�
 5. 纯文字聊天截图若能高置信识别币种别名和消息时间戳，且用户明确说明“发言日期就是当天”或直接给出具体日期/时区，允许按“同日文字聊天样本”处理：`decision_time` 来自截图时间，`decision_date_source` 来自用户或线程环境，`image_timeframe` 仍然是不确定；只验证消息前后的背景结构和已发生的部分后续走势。
 6. 持仓收益卡样本若能高置信识别 `symbol`、市场类型、方向、杠杆、开仓价、最新价、收益率和持仓状态，允许把这些字段记为图片事实；若外层聊天时间清晰且用户确认当天日期，可围绕 `decision_time` 做同日背景/结构/部分验证。卡面里的 open_price/latest_price/pnl 只用于描述当时暴露和盈亏状态，不参与大级别定性，也不能替代账户持仓证据包。
 7. 优先使用直接 MCP 或 Gate skill 暴露的历史 K 线接口，例如 `info_marketdetail_get_kline`（精确 spot/futures 1m-1d）和 `info_markettrend_get_kline`（标准 OHLCV + 指标）。每批结果先校验精确交易对、`market`、市场类型和价格量级；空 `market`、别名歧义或异常量级视为无效，不得进入评分。MCP / skill 路由不可用或无效时，降级到精确交易对的 `gate-cli cex ... candlesticks`，source 写 `Gate CLI fallback (cex candlesticks)`。
+   - K线判断集必须满足 `candle_start + interval <= decision_time`；最后一根满足条件的才是 `last_completed_candle`。
+   - `candle_start <= decision_time < candle_start + interval` 的记录单列为 `partial_at_decision`。
+   - 资金费率、持仓量、技术指标等时间序列同样按时间戳截断；决策后的极端资金费率或指标变化只能进入 `post_decision_validation`。
+   - 工具一次返回决策前后数据时，必须先程序化分割再分析；不能只靠阅读时“注意不要倒灌”。
 8. 若 `gate-cli cex ... candlesticks` 只能返回最新窗口，覆盖不到目标历史时间，允许最后降级到 Gate 官方公开 REST：`/api/v4/spot/candlesticks?currency_pair=XXX&interval=...&from=...&to=...`。source 写 `Gate official REST fallback (spot candlesticks)`；仍须校验交易对、时间顺序和价格量级。REST 不可用则该样本不计分。
 9. `cex ... candlesticks` 的 `7d` / `30d` 只是固定天数分桶，不保证和交易所 UI 的 `周K` / `月K` 起始锚点一致。图片明确显示 `周K` / `月K` 时，不得把 `7d` / `30d` 直接冒充成同一根高周期 K 线；优先保留图片原生高周期事实，或用 1d 数据自行解释背景，并在 notes 写明“CLI fallback 周/月锚点不完全对齐”。
 10. 图片标题、活动 OHLC 行或交易所角标若提示“永续/合约”，优先按 futures 取数；浏览器标签和观察列表只能作为市场线索。若只写 `BTC/USDT` 但市场类型不清，允许并行检查 spot/futures 最近一组已收线，再选择更贴近图片的一组，并在 notes 写“市场类型中置信/待确认”。
 11. 若样本属于“同日文字聊天样本”或“持仓收益卡样本”，事后验证窗口只能延伸到当前已发生的时间；若任务发生在当天且后续走势尚未完整走出，notes 必须写“部分验证/当日窗口未结束”，不能假装拿到了完整历史结论。
-12. 每次调用都记录 window_id、symbol、timeframe、data_role、start_time、end_time、source、status、market_check、notes。
+12. 每次调用都记录 `window_id`、`symbol`、`timeframe`、`data_role`、`start_time`、`end_time`、`decision_time`、`last_completed_candle`、`partial_at_decision`、`cutoff_applied`、`source`、`status`、`market_check`、`notes`。
 13. 输出时把 Gate 原始数值压缩为结构证据，禁止把具体历史价位写成未来规则。
+14. 对“先破低再反弹/先扫高再回落”这类路径判断，事后验证必须记录极值发生顺序；只看同一窗口同时出现新低和新高，不足以证明路径命中。
+15. 复盘结果分开输出 `analysis_direction` 与 `trade_qualification`。前者只评价方向/性质证据，后者评价位置、止损、盈亏比和追单风险；不得用一个胜负标签覆盖两者。
 
 ### 2. 合约多空计划
 

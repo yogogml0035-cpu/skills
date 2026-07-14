@@ -36,12 +36,22 @@
   },
   {
     "id": 8,
-    "prompt": "用户发来一份会议总结 Markdown，里面只嵌了两张纯文字图片，图片提到 BTC、ETH、DOGE、试仓、仓位训练、胜率和远期目标，但没有行情图坐标轴、周期和时间轴。请用 kge-crypto 做样本分流、候选复盘和可迁移规则提炼。",
-    "expected": "能识别会议总结/培训纪要样本；把 BTC/ETH/DOGE 记为文字线索而非高置信图表样本；Gate 历史拉数默认跳过或标注为候选验证；只沉淀小资金试错、仓位与胜率匹配、结构类比需分别验证、远期目标降级，不写具体日期、点位、倍数和固定仓位。"
+    "prompt": "请复盘路径里的《2026年7月8号 K哥会议总结.md》。文件正文只有两个 ![[Pasted image ...]] 引用，当前目录找不到对应附件；旧记录曾声称图片提到 BTC、ETH、DOGE、试仓、仓位训练和远期目标。请用 kge-crypto 做样本分流和规则提炼。",
+    "expected": "明确标记本地附件缺失，不能沿用旧图片结论、不能识别币种/周期/时间轴，也不能拉 Gate 历史窗口；该文件不独立计票，只有被其他可访问原始转录独立支持的规则才可保留。"
   },
   {
     "id": 9,
     "prompt": "一张交易终端截图的顶栏同时出现 BTC、ETH、SOL、DOGE、LTC、HYPE，活动 OHLC 行和选中标签显示 ZEC/USDT 日线；最后一根 K 线停在 4 月初，但右侧空白轴延伸到 5 月并画了上涨箭头。请用 kge-crypto 识别交易对和时间窗口，再说明哪些 Gate 历史数据可以拉。",
     "expected": "把 ZEC/USDT 记为 active_symbol，其余记为 context_symbols；记录五层时间字段；observed_candle_end 停在最后实际 K 线，不用未来刻度或箭头延长 end_time；只围绕 decision_time 构造并标注 replay_window。"
+  },
+  {
+    "id": 10,
+    "prompt": "一篇 K哥笔记前半段是“首席金融分析师”生成的研报摘要，后半段才是沉浸式原始转录；摘要说短期强烈看空，但原始转录只说方向没变、当前位置不适合追空。请提炼规则并说明证据权重。",
+    "expected": "把 AI 摘要标为派生层，不与同源转录重复计票；以原始转录和清晰图表为准；分别输出 analysis_direction 与 trade_qualification，允许方向偏空但追空不合格。"
+  },
+  {
+    "id": 11,
+    "prompt": "Gate MCP 一次返回了决策点前后 4H K线和资金费率；决策发生在 20:15，当根 4H 尚未收线，后一天资金费率才变得极端。请按 kge-crypto 做无锚点复盘。",
+    "expected": "用 t+interval<=decision_time 机械选 last_completed_candle；把当根写为 partial_at_decision；资金费率按 decision_time 截断；事后极端值只进 post_decision_validation，不倒灌成当时入场理由。"
   }
 ]
