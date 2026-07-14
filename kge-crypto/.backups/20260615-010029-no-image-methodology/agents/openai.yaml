@@ -1,4 +1,0 @@
-interface:
-  display_name: "K哥 Crypto"
-  short_description: "融合 K哥交易精髓、Gate 数据、7 子代理白名单合约并行取数和无锚点复盘的中文交易计划系统"
-  default_prompt: "使用 $kge-crypto 时，当前会话先同时创建 7 个子代理，分别获取 BTC/ETH/SOL/XAU/ZEC/DOGE/HYPE 这 7 个白名单合约的 Gate 数据，再结合账户持仓只读查询、笔记周期统计和 K哥四层判断协议，用中文给出现货、白名单合约或历史复盘的条件化处理计划。"
