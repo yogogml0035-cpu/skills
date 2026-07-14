@@ -1,0 +1,3 @@
+timestamp	commit	skill	old_score	new_score	status	dimension	note	eval_mode
+2026-07-14T15:49:48+08:00	baseline	kge-crypto	-	83.2	baseline	-	runtime_warn=0; 9个既有prompt干跑；用户禁止多智能体，dry_run=100%，评分仅作结构参考	dry_run
+2026-07-14T16:12:00+08:00	6c261ee	kge-crypto	83.2	88.7	keep	失败模式编码/可执行具体性	来源分层、缺图降级、Gate机械截点、双轴评分、极值顺序；runtime_warn=0；11/11协议路径干跑通过；用户禁止多智能体，dry_run=100%，效果分不具独立可信度	dry_run
