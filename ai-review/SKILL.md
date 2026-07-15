@@ -1,9 +1,9 @@
 ---
-name: ai-review-2-0
+name: ai-review
 description: "面向个人本地 Git 工作空间的证据优先代码审查：读取需求与验收、适用的 AGENTS.md 和真实 diff，按 Spec、Correctness、Architecture、Evidence 四道审查门检查需求对齐、行为边界、接口数据、安全权限、可靠性、架构和验证证据；输出带严重度、位置、处置方式和门禁结论的 findings，并把已确认、可复用、项目特定的问题最小化沉淀到正确作用域的 AGENTS.md。用于用户要求 review、代码审查、审查当前工作区或分支、检查提交前风险，或复盘 review 问题并更新 harness 时。默认不修改业务代码、不提交、不推送。"
 ---
 
-# AI Review 2.0
+# AI Review
 
 把语义判断的 **Review** 与可重复执行的 **Verification** 分开，再把已确认的问题转化为下一次任务可复用的 harness 规则。
 
