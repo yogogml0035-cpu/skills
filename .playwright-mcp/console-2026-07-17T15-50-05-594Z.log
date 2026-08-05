@@ -1,0 +1,1 @@
+[   30279ms] [ERROR] Blocked script execution in 'https://raw.githubusercontent.com/alchaincyf/nuwa-skill/main/SKILL.md' because the document's frame is sandboxed and the 'allow-scripts' permission is not set. @ https://raw.githubusercontent.com/alchaincyf/nuwa-skill/main/SKILL.md:0
