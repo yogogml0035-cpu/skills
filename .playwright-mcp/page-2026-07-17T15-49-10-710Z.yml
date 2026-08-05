@@ -1,0 +1,1019 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - link "Skip to content" [ref=e4] [cursor=pointer]:
+      - /url: "#start-of-content"
+    - banner [ref=e6]:
+      - heading "Navigation Menu" [level=2] [ref=e7]
+      - generic [ref=e9]:
+        - button "Toggle navigation" [ref=e11] [cursor=pointer]
+        - link "Homepage" [ref=e17] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e20]:
+          - link "Sign in" [ref=e21] [cursor=pointer]:
+            - /url: /login?return_to=https%3A%2F%2Fgithub.com%2Falchaincyf%2Fnuwa-skill
+          - button "Appearance settings" [ref=e24] [cursor=pointer]
+  - main [ref=e28]:
+    - generic [ref=e29]:
+      - generic [ref=e30]:
+        - generic [ref=e32]:
+          - link "alchaincyf" [ref=e36] [cursor=pointer]:
+            - /url: /alchaincyf
+          - generic [ref=e37]: /
+          - strong [ref=e38]:
+            - link "nuwa-skill" [ref=e39] [cursor=pointer]:
+              - /url: /alchaincyf/nuwa-skill
+          - generic [ref=e40]: Public
+        - generic [ref=e41]:
+          - list:
+            - listitem [ref=e42]:
+              - link "You must be signed in to change notification settings" [ref=e43] [cursor=pointer]:
+                - /url: /login?return_to=%2Falchaincyf%2Fnuwa-skill
+                - text: Notifications
+            - listitem [ref=e46]:
+              - link "Fork 4k" [ref=e47] [cursor=pointer]:
+                - /url: /login?return_to=%2Falchaincyf%2Fnuwa-skill
+                - text: Fork
+                - generic "3,977" [ref=e50]: 4k
+            - listitem [ref=e51]:
+              - link "You must be signed in to star a repository" [ref=e53] [cursor=pointer]:
+                - /url: /login?return_to=%2Falchaincyf%2Fnuwa-skill
+                - text: Star
+                - generic "28164 users starred this repository" [ref=e56]: 28.2k
+      - navigation "Repository" [ref=e57]:
+        - list [ref=e58]:
+          - listitem [ref=e59]:
+            - link "Code" [ref=e60] [cursor=pointer]:
+              - /url: /alchaincyf/nuwa-skill
+          - listitem [ref=e64]:
+            - link "Issues 3" [ref=e65] [cursor=pointer]:
+              - /url: /alchaincyf/nuwa-skill/issues
+              - generic [ref=e69]: Issues
+              - generic "3" [ref=e70]
+          - listitem [ref=e71]:
+            - link "Pull requests 4" [ref=e72] [cursor=pointer]:
+              - /url: /alchaincyf/nuwa-skill/pulls
+              - generic [ref=e75]: Pull requests
+              - generic "4" [ref=e76]
+          - listitem [ref=e77]:
+            - link "Actions" [ref=e78] [cursor=pointer]:
+              - /url: /alchaincyf/nuwa-skill/actions
+          - listitem [ref=e82]:
+            - link "Projects" [ref=e83] [cursor=pointer]:
+              - /url: /alchaincyf/nuwa-skill/projects
+          - listitem [ref=e87]:
+            - link "Security and quality" [ref=e88] [cursor=pointer]:
+              - /url: /alchaincyf/nuwa-skill/security
+          - listitem [ref=e92]:
+            - link "Insights" [ref=e93] [cursor=pointer]:
+              - /url: /alchaincyf/nuwa-skill/pulse
+    - generic [ref=e109]:
+      - heading "alchaincyf/nuwa-skill" [level=1] [ref=e111]
+      - generic [ref=e112]:
+        - generic [ref=e115]:
+          - generic [ref=e116]:
+            - generic [ref=e117]:
+              - button "main branch" [ref=e119] [cursor=pointer]:
+                - generic [ref=e120]: main
+              - generic [ref=e128]:
+                - link "Go to Branches page" [ref=e129] [cursor=pointer]:
+                  - /url: /alchaincyf/nuwa-skill/branches
+                - link "Go to Tags page" [ref=e132] [cursor=pointer]:
+                  - /url: /alchaincyf/nuwa-skill/tags
+            - generic [ref=e135]:
+              - button "Go to file" [ref=e138] [cursor=pointer]
+              - button "Code" [ref=e141] [cursor=pointer]
+          - generic [ref=e144]:
+            - generic [ref=e145]:
+              - heading "Folders and files" [level=2] [ref=e146]
+              - table "Folders and files" [ref=e147]:
+                - rowgroup:
+                  - row "Name Last commit message Last commit date":
+                    - columnheader "Name"
+                    - columnheader "Last commit message"
+                    - columnheader "Last commit date"
+                - rowgroup [ref=e148]:
+                  - row [ref=e149]:
+                    - 'cell "Latest commit alchaincyf claude commits by alchaincyf and commits by claude feat: 社区收录PR半自动检查——GitHub Action自动验形式门槛(只改COMMUNITY.md/仓库存在/FIDELITY≥… Open commit details Commit 72857dc · Jul 2, 20262 weeks ago History View commit history for this file." [ref=e150]':
+                      - generic [ref=e151]:
+                        - heading "Latest commit" [level=2] [ref=e152]
+                        - generic [ref=e153]:
+                          - generic [ref=e154]:
+                            - generic [ref=e156]:
+                              - img "alchaincyf" [ref=e157]
+                              - img "claude" [ref=e158]
+                            - link "commits by alchaincyf" [ref=e160] [cursor=pointer]:
+                              - /url: /alchaincyf/nuwa-skill/commits?author=alchaincyf
+                              - text: alchaincyf
+                            - generic [ref=e161]: and
+                            - link "commits by claude" [ref=e163] [cursor=pointer]:
+                              - /url: /alchaincyf/nuwa-skill/commits?author=claude
+                              - text: claude
+                          - generic [ref=e164]:
+                            - 'link "feat: 社区收录PR半自动检查——GitHub Action自动验形式门槛(只改COMMUNITY.md/仓库存在/FIDELITY≥…" [ref=e167] [cursor=pointer]':
+                              - /url: /alchaincyf/nuwa-skill/commit/72857dc720f4d1dd3e68a40a544341dfc65ea33e
+                            - button "Open commit details" [ref=e168] [cursor=pointer]
+                        - generic [ref=e171]:
+                          - generic [ref=e173]:
+                            - link "Commit 72857dc" [ref=e174] [cursor=pointer]:
+                              - /url: /alchaincyf/nuwa-skill/commit/72857dc720f4d1dd3e68a40a544341dfc65ea33e
+                              - text: 72857dc
+                            - text: ·
+                            - generic "Jul 2, 2026, 11:11 GMT+8" [ref=e175]: Jul 2, 20262 weeks ago
+                          - generic [ref=e176]:
+                            - heading "History" [level=2] [ref=e177]
+                            - link "View commit history for this file." [ref=e179] [cursor=pointer]:
+                              - /url: /alchaincyf/nuwa-skill/commits/main/
+                  - row [ref=e181]:
+                    - cell [ref=e182]:
+                      - link ".github, (Directory)" [ref=e189] [cursor=pointer]:
+                        - /url: /alchaincyf/nuwa-skill/tree/main/.github
+                        - text: .github
+                    - cell [ref=e190]:
+                      - 'link "feat: 社区收录PR半自动检查——GitHub Action自动验形式门槛(只改COMMUNITY.md/仓库存在/FIDELITY≥…" [ref=e193] [cursor=pointer]':
+                        - /url: /alchaincyf/nuwa-skill/commit/72857dc720f4d1dd3e68a40a544341dfc65ea33e
+                    - cell "Jul 2, 20262 weeks ago" [ref=e194]
+                  - row [ref=e196]:
+                    - cell [ref=e197]:
+                      - link "assets, (Directory)" [ref=e204] [cursor=pointer]:
+                        - /url: /alchaincyf/nuwa-skill/tree/main/assets
+                        - text: assets
+                    - cell [ref=e205]:
+                      - link "replace hero.gif with alchemy distillation animation (huashu-design)" [ref=e208] [cursor=pointer]:
+                        - /url: /alchaincyf/nuwa-skill/commit/8ff461d4a1d562993ae27eb3802378351c87817f
+                    - cell "Jun 6, 2026last month" [ref=e209]
+                  - row [ref=e211]:
+                    - cell [ref=e212]:
+                      - link "examples, (Directory)" [ref=e219] [cursor=pointer]:
+                        - /url: /alchaincyf/nuwa-skill/tree/main/examples
+                        - text: examples
+                    - cell [ref=e220]:
+                      - 'link "feat: 保真度评分卡全覆盖——15个官方skill独立双agent(Opus 4.8)盲测全员A级(89-97分); 四语README…" [ref=e223] [cursor=pointer]':
+                        - /url: /alchaincyf/nuwa-skill/commit/8b6a720739fa1113a69996c16812b2c6e3e13e9f
+                    - cell "Jul 2, 20262 weeks ago" [ref=e224]
+                  - row [ref=e226]:
+                    - cell [ref=e227]:
+                      - link "promo, (Directory)" [ref=e234] [cursor=pointer]:
+                        - /url: /alchaincyf/nuwa-skill/tree/main/promo
+                        - text: promo
+                    - cell [ref=e235]:
+                      - link "add promo/ — 宣传素材(deck/hero film/landing/quote cards) by huashu-design" [ref=e238] [cursor=pointer]:
+                        - /url: /alchaincyf/nuwa-skill/commit/75deca36c2c6e3324a99e3efacb0fb2976125373
+                    - cell "Jun 6, 2026last month" [ref=e239]
+                  - row [ref=e241]:
+                    - cell [ref=e242]:
+                      - link "references, (Directory)" [ref=e249] [cursor=pointer]:
+                        - /url: /alchaincyf/nuwa-skill/tree/main/references
+                        - text: references
+                    - cell [ref=e250]:
+                      - 'link "feat: 生态层——CONTRIBUTING(SKILL.md核心资产规则+伦理红线)+COMMUNITY社区索引+保真度评分卡(首批芒…" [ref=e253] [cursor=pointer]':
+                        - /url: /alchaincyf/nuwa-skill/commit/d9e1e271f4cecf1713aba285c4e57f2f2ba17479
+                    - cell "Jul 2, 20262 weeks ago" [ref=e254]
+                  - row [ref=e256]:
+                    - cell [ref=e257]:
+                      - link "scripts, (Directory)" [ref=e264] [cursor=pointer]:
+                        - /url: /alchaincyf/nuwa-skill/tree/main/scripts
+                        - text: scripts
+                    - cell [ref=e265]:
+                      - link "add scripts/ directory with utility scripts, update SKILL.md paths" [ref=e268] [cursor=pointer]:
+                        - /url: /alchaincyf/nuwa-skill/commit/43ec5b9ad4daf4167dd69fabeb61980053084ad6
+                    - cell "Apr 8, 20263 months ago" [ref=e269]
+                  - row [ref=e271]:
+                    - cell [ref=e272]:
+                      - link "6-agents-parallel.png, (File)" [ref=e279] [cursor=pointer]:
+                        - /url: /alchaincyf/nuwa-skill/blob/main/6-agents-parallel.png
+                        - text: 6-agents-parallel.png
+                    - cell [ref=e280]:
+                      - 'link "chore: rename brand from AI进化论-花生 to 花叔" [ref=e283] [cursor=pointer]':
+                        - /url: /alchaincyf/nuwa-skill/commit/7ed0ab451e70b501195503f6eb46c0d1e88e9a39
+                    - cell "Apr 9, 20263 months ago" [ref=e284]
+                  - row [ref=e286]:
+                    - cell [ref=e287]:
+                      - link "COMMUNITY.md, (File)" [ref=e294] [cursor=pointer]:
+                        - /url: /alchaincyf/nuwa-skill/blob/main/COMMUNITY.md
+                        - text: COMMUNITY.md
+                    - cell [ref=e295]:
+                      - 'link "feat: 生态层——CONTRIBUTING(SKILL.md核心资产规则+伦理红线)+COMMUNITY社区索引+保真度评分卡(首批芒…" [ref=e298] [cursor=pointer]':
+                        - /url: /alchaincyf/nuwa-skill/commit/d9e1e271f4cecf1713aba285c4e57f2f2ba17479
+                    - cell "Jul 2, 20262 weeks ago" [ref=e299]
+                  - row [ref=e301]:
+                    - cell [ref=e302]:
+                      - link "CONTRIBUTING.md, (File)" [ref=e309] [cursor=pointer]:
+                        - /url: /alchaincyf/nuwa-skill/blob/main/CONTRIBUTING.md
+                        - text: CONTRIBUTING.md
+                    - cell [ref=e310]:
+                      - 'link "feat: 社区收录PR半自动检查——GitHub Action自动验形式门槛(只改COMMUNITY.md/仓库存在/FIDELITY≥…" [ref=e313] [cursor=pointer]':
+                        - /url: /alchaincyf/nuwa-skill/commit/72857dc720f4d1dd3e68a40a544341dfc65ea33e
+                    - cell "Jul 2, 20262 weeks ago" [ref=e314]
+                  - row [ref=e316]:
+                    - cell [ref=e317]:
+                      - link "LICENSE, (File)" [ref=e324] [cursor=pointer]:
+                        - /url: /alchaincyf/nuwa-skill/blob/main/LICENSE
+                        - text: LICENSE
+                    - cell [ref=e325]:
+                      - 'link "Initial release: Nuwa — distill how anyone thinks" [ref=e328] [cursor=pointer]':
+                        - /url: /alchaincyf/nuwa-skill/commit/993194d7a4266d4be3ce9cfec5ab18f37eadb1c3
+                    - cell "Apr 5, 20263 months ago" [ref=e329]
+                  - row [ref=e331]:
+                    - cell [ref=e332]:
+                      - link "README.md, (File)" [ref=e339] [cursor=pointer]:
+                        - /url: /alchaincyf/nuwa-skill/blob/main/README.md
+                        - text: README.md
+                    - cell [ref=e340]:
+                      - 'link "feat: 保真度评分卡全覆盖——15个官方skill独立双agent(Opus 4.8)盲测全员A级(89-97分); 四语README…" [ref=e343] [cursor=pointer]':
+                        - /url: /alchaincyf/nuwa-skill/commit/8b6a720739fa1113a69996c16812b2c6e3e13e9f
+                    - cell "Jul 2, 20262 weeks ago" [ref=e344]
+                  - row [ref=e346]:
+                    - cell [ref=e347]:
+                      - link "README_EN.md, (File)" [ref=e354] [cursor=pointer]:
+                        - /url: /alchaincyf/nuwa-skill/blob/main/README_EN.md
+                        - text: README_EN.md
+                    - cell [ref=e355]:
+                      - 'link "feat: 保真度评分卡全覆盖——15个官方skill独立双agent(Opus 4.8)盲测全员A级(89-97分); 四语README…" [ref=e358] [cursor=pointer]':
+                        - /url: /alchaincyf/nuwa-skill/commit/8b6a720739fa1113a69996c16812b2c6e3e13e9f
+                    - cell "Jul 2, 20262 weeks ago" [ref=e359]
+                  - row [ref=e361]:
+                    - cell [ref=e362]:
+                      - link "README_ES.md, (File)" [ref=e369] [cursor=pointer]:
+                        - /url: /alchaincyf/nuwa-skill/blob/main/README_ES.md
+                        - text: README_ES.md
+                    - cell [ref=e370]:
+                      - 'link "feat: 保真度评分卡全覆盖——15个官方skill独立双agent(Opus 4.8)盲测全员A级(89-97分); 四语README…" [ref=e373] [cursor=pointer]':
+                        - /url: /alchaincyf/nuwa-skill/commit/8b6a720739fa1113a69996c16812b2c6e3e13e9f
+                    - cell "Jul 2, 20262 weeks ago" [ref=e374]
+                  - row [ref=e376]:
+                    - cell [ref=e377]:
+                      - link "README_JA.md, (File)" [ref=e384] [cursor=pointer]:
+                        - /url: /alchaincyf/nuwa-skill/blob/main/README_JA.md
+                        - text: README_JA.md
+                    - cell [ref=e385]:
+                      - 'link "feat: 保真度评分卡全覆盖——15个官方skill独立双agent(Opus 4.8)盲测全员A级(89-97分); 四语README…" [ref=e388] [cursor=pointer]':
+                        - /url: /alchaincyf/nuwa-skill/commit/8b6a720739fa1113a69996c16812b2c6e3e13e9f
+                    - cell "Jul 2, 20262 weeks ago" [ref=e389]
+                  - row [ref=e391]:
+                    - cell [ref=e392]:
+                      - link "README_KO.md, (File)" [ref=e399] [cursor=pointer]:
+                        - /url: /alchaincyf/nuwa-skill/blob/main/README_KO.md
+                        - text: README_KO.md
+                    - cell [ref=e400]:
+                      - 'link "feat: 保真度评分卡全覆盖——15个官方skill独立双agent(Opus 4.8)盲测全员A级(89-97分); 四语README…" [ref=e403] [cursor=pointer]':
+                        - /url: /alchaincyf/nuwa-skill/commit/8b6a720739fa1113a69996c16812b2c6e3e13e9f
+                    - cell "Jul 2, 20262 weeks ago" [ref=e404]
+                  - row [ref=e406]:
+                    - cell [ref=e407]:
+                      - link "SKILL.md, (File)" [ref=e414] [cursor=pointer]:
+                        - /url: /alchaincyf/nuwa-skill/blob/main/SKILL.md
+                        - text: SKILL.md
+                    - cell [ref=e415]:
+                      - 'link "optimize SKILL.md: 产出description精简规则(≤300字,防超1024 loader上限) — 采纳自PR #…" [ref=e418] [cursor=pointer]':
+                        - /url: /alchaincyf/nuwa-skill/commit/0d7ef02a62b5d277f00d77a1d6d87d1298895f73
+                    - cell "Jul 2, 20262 weeks ago" [ref=e419]
+                  - row [ref=e421]:
+                    - cell [ref=e422]:
+                      - link "advisory-board.png, (File)" [ref=e429] [cursor=pointer]:
+                        - /url: /alchaincyf/nuwa-skill/blob/main/advisory-board.png
+                        - text: advisory-board.png
+                    - cell [ref=e430]:
+                      - 'link "chore: rename brand from AI进化论-花生 to 花叔" [ref=e433] [cursor=pointer]':
+                        - /url: /alchaincyf/nuwa-skill/commit/7ed0ab451e70b501195503f6eb46c0d1e88e9a39
+                    - cell "Apr 9, 20263 months ago" [ref=e434]
+                  - row [ref=e436]:
+                    - cell [ref=e437]:
+                      - link "cover-distill-minds.png, (File)" [ref=e444] [cursor=pointer]:
+                        - /url: /alchaincyf/nuwa-skill/blob/main/cover-distill-minds.png
+                        - text: cover-distill-minds.png
+                    - cell [ref=e445]:
+                      - 'link "chore: rename brand from AI进化论-花生 to 花叔" [ref=e448] [cursor=pointer]':
+                        - /url: /alchaincyf/nuwa-skill/commit/7ed0ab451e70b501195503f6eb46c0d1e88e9a39
+                    - cell "Apr 9, 20263 months ago" [ref=e449]
+                  - row [ref=e451]:
+                    - cell [ref=e452]:
+                      - link "wechat-qrcode.jpg, (File)" [ref=e459] [cursor=pointer]:
+                        - /url: /alchaincyf/nuwa-skill/blob/main/wechat-qrcode.jpg
+                        - text: wechat-qrcode.jpg
+                    - cell [ref=e460]:
+                      - link "更新关于作者区域（公众号二维码+网站反链）+ 新skill置顶🔥标志" [ref=e463] [cursor=pointer]:
+                        - /url: /alchaincyf/nuwa-skill/commit/623bfc21e4aa49272cfe7ccc58d844fd84932e26
+                    - cell "Apr 7, 20263 months ago" [ref=e464]
+                  - row [ref=e466]:
+                    - cell [ref=e467]:
+                      - link "x-thread-en.md, (File)" [ref=e474] [cursor=pointer]:
+                        - /url: /alchaincyf/nuwa-skill/blob/main/x-thread-en.md
+                        - text: x-thread-en.md
+                    - cell [ref=e475]:
+                      - 'link "chore: rename brand from AI进化论-花生 to 花叔" [ref=e478] [cursor=pointer]':
+                        - /url: /alchaincyf/nuwa-skill/commit/7ed0ab451e70b501195503f6eb46c0d1e88e9a39
+                    - cell "Apr 9, 20263 months ago" [ref=e479]
+            - generic [ref=e482]:
+              - generic [ref=e483]:
+                - heading "Repository files navigation" [level=2] [ref=e484]
+                - navigation "Repository files" [ref=e485]:
+                  - list [ref=e486]:
+                    - listitem [ref=e487]:
+                      - link "README" [ref=e488] [cursor=pointer]:
+                        - /url: "#"
+                    - listitem [ref=e490]:
+                      - link "Contributing" [ref=e491] [cursor=pointer]:
+                        - /url: "#"
+                    - listitem [ref=e493]:
+                      - link "MIT license" [ref=e494] [cursor=pointer]:
+                        - /url: "#"
+                - button "Outline" [ref=e496] [cursor=pointer]
+              - article [ref=e500]:
+                - generic [ref=e501]:
+                  - generic [ref=e502]:
+                    - heading "女娲.skill" [level=1] [ref=e503]
+                    - 'link "Permalink: 女娲.skill" [ref=e504] [cursor=pointer]':
+                      - /url: "#女娲skill"
+                  - paragraph [ref=e507]:
+                    - generic:
+                      - generic:
+                        - link:
+                          - /url: https://github.com/alchaincyf/nuwa-skill/blob/main/assets/hero.gif
+                        - button
+                    - subscript [ref=e508]:
+                      - text: 动画由
+                      - link "huashu-design" [ref=e509] [cursor=pointer]:
+                        - /url: https://github.com/alchaincyf/huashu-design
+                      - text: skill 制作
+                  - blockquote [ref=e510]:
+                    - paragraph [ref=e511]:
+                      - emphasis [ref=e512]: 「你想蒸馏的下一个员工，何必是同事」
+                  - paragraph [ref=e513]:
+                    - link [ref=e514] [cursor=pointer]:
+                      - /url: /alchaincyf/nuwa-skill/blob/main/LICENSE
+                      - 'img "License: MIT" [ref=e515]'
+                    - link [ref=e516] [cursor=pointer]:
+                      - /url: https://agentskills.io
+                      - img "Agent Skills" [ref=e517]
+                    - link [ref=e518] [cursor=pointer]:
+                      - /url: https://skills.sh
+                      - img "skills.sh" [ref=e519]
+                    - link [ref=e520] [cursor=pointer]:
+                      - /url: "#%E5%AE%89%E8%A3%85"
+                      - img "Multi-Runtime" [ref=e521]
+                  - paragraph [ref=e522]:
+                    - strong [ref=e523]: 女娲帮你蒸馏任何人的思维方式，让乔布斯、马斯克、芒格、费曼都给你打工。
+                  - paragraph [ref=e524]:
+                    - subscript [ref=e525]:
+                      - text: 基于开放的
+                      - link "Agent Skills 协议" [ref=e526] [cursor=pointer]:
+                        - /url: https://agentskills.io
+                      - text: ，可在 Claude Code、Codex、Cursor、OpenClaw、Hermes Agent、CodeBuddy、Workbuddy、Gemini CLI、OpenCode 等 50+ 兼容 runtime 中运行。
+                  - paragraph [ref=e527]:
+                    - link "同事.skill" [ref=e528] [cursor=pointer]:
+                      - /url: https://github.com/titanwings/colleague-skill
+                    - text: 证明了蒸馏一个人是可行的。 那何必蒸馏同事？去蒸馏乔布斯、芒格、费曼、马斯克。 只需输入一个名字，女娲自动完成调研、提炼、验证全流程。
+                  - paragraph [ref=e529]:
+                    - link "看效果" [ref=e530] [cursor=pointer]:
+                      - /url: "#%E6%95%88%E6%9E%9C%E7%A4%BA%E4%BE%8B"
+                    - text: ·
+                    - link "安装" [ref=e531] [cursor=pointer]:
+                      - /url: "#%E5%AE%89%E8%A3%85"
+                    - text: ·
+                    - link "它蒸馏了什么" [ref=e532] [cursor=pointer]:
+                      - /url: "#%E5%A5%B3%E5%A8%B2%E8%92%B8%E9%A6%8F%E4%BA%86%E4%BB%80%E4%B9%88"
+                    - text: ·
+                    - link "工作原理" [ref=e533] [cursor=pointer]:
+                      - /url: "#%E5%B7%A5%E4%BD%9C%E5%8E%9F%E7%90%86"
+                  - paragraph [ref=e534]:
+                    - strong [ref=e535]: "其他语言 / Other Languages:"
+                  - paragraph [ref=e536]:
+                    - link "English" [ref=e537] [cursor=pointer]:
+                      - /url: /alchaincyf/nuwa-skill/blob/main/README_EN.md
+                    - text: ·
+                    - link "日本語" [ref=e538] [cursor=pointer]:
+                      - /url: /alchaincyf/nuwa-skill/blob/main/README_JA.md
+                    - text: ·
+                    - link "한국어" [ref=e539] [cursor=pointer]:
+                      - /url: /alchaincyf/nuwa-skill/blob/main/README_KO.md
+                    - text: ·
+                    - link "Español" [ref=e540] [cursor=pointer]:
+                      - /url: /alchaincyf/nuwa-skill/blob/main/README_ES.md
+                  - paragraph [ref=e541]:
+                    - link [ref=e542] [cursor=pointer]:
+                      - /url: https://star-history.com/#alchaincyf/nuwa-skill&Date
+                      - img "Star History Chart" [ref=e543]
+                - separator [ref=e544]
+                - generic [ref=e545]:
+                  - heading "效果示例" [level=2] [ref=e546]
+                  - 'link "Permalink: 效果示例" [ref=e547] [cursor=pointer]':
+                    - /url: "#效果示例"
+                - generic [ref=e550]:
+                  - code [ref=e552]: 用户 ❯ 我同时想做自媒体、写书、做独立开发，精力完全不够 Naval ❯ 你列了三个欲望。每个欲望都是你跟不快乐签的一份合同。 不是精力不够，是合同太多。 问你自己：哪一个做起来你会忘记时间？ 那个就是你的特定知识所在。 不是三选一。是先一，再一，再一。 串行复利，不是并行内耗。
+                  - button "Copy code to clipboard" [ref=e554] [cursor=pointer]
+                - generic [ref=e558]:
+                  - code [ref=e560]: 用户 ❯ 我们的SaaS产品获客成本太高了 马斯克 ❯ 先别想怎么降。先算物理极限。 获客的最小必要动作是什么？用户从知道你到付费， 信息传递的理论最短路径是什么？ 现在你的实际路径是理论路径的几倍？ 如果超过3倍，中间一定有可以砍掉的步骤。 不是优化漏斗，是质疑漏斗本身该不该存在。
+                  - button "Copy code to clipboard" [ref=e562] [cursor=pointer]
+                - paragraph [ref=e566]: 再来一个大家更熟悉的。蒸馏乔布斯之后，问他「OpenAI和Anthropic谁的方向对」：
+                - generic [ref=e567]:
+                  - code [ref=e569]: 用户 ❯ OpenAI和Anthropic谁的方向是对的？ 乔布斯 ❯ 你问错了。这不是一场关于方向的竞赛。 这是一场关于品味的竞赛。 OpenAI像1985年的微软。什么都做，什么都要赢。 这种策略能赢市场份额。Bill Gates就是这么赢的。 问题是——当你什么都做的时候，你不可能每件事都做到 insanely great。 Anthropic更像早期的Apple。聚焦。 Focus means saying no to a hundred good ideas. 但两家公司都犯了一个我绝对不会犯的错误—— 他们不控制硬件。 最终赢的可能是同时控制芯片、模型和用户界面的人。 你知道现在谁在同时做这三件事吗？Apple.
+                  - button "Copy code to clipboard" [ref=e571] [cursor=pointer]
+                - paragraph [ref=e575]:
+                  - text: 这不是角色扮演。乔布斯用的是「聚焦即说不」和「端到端控制」心智模型，Naval用的是「欲望即合同」，马斯克用的是「渐近极限法」。
+                  - strong [ref=e576]: 它们不是在复读名人语录，是在用名人的认知框架帮你分析。
+                - separator [ref=e577]
+                - generic [ref=e578]:
+                  - heading "安装" [level=2] [ref=e579]
+                  - 'link "Permalink: 安装" [ref=e580] [cursor=pointer]':
+                    - /url: "#安装"
+                - paragraph [ref=e583]:
+                  - text: 女娲基于开放的
+                  - link "Agent Skills" [ref=e584] [cursor=pointer]:
+                    - /url: https://agentskills.io
+                  - text: 协议，可在任何 skills-compatible 的 AI agent runtime 中运行。
+                - generic [ref=e585]:
+                  - heading "方式一：一行命令（推荐，跨 runtime）" [level=3] [ref=e586]
+                  - 'link "Permalink: 方式一：一行命令（推荐，跨 runtime）" [ref=e587] [cursor=pointer]':
+                    - /url: "#方式一一行命令推荐跨-runtime"
+                - paragraph [ref=e590]: 打开你正在用的 agent（Claude Code、Codex、Cursor、OpenClaw、Hermes、CodeBuddy、Workbuddy、Gemini CLI、OpenCode 等），告诉它：
+                - generic [ref=e591]:
+                  - code [ref=e593]: 帮我安装这个 skill：https://github.com/alchaincyf/nuwa-skill
+                  - button "Copy code to clipboard" [ref=e595] [cursor=pointer]
+                - paragraph [ref=e599]:
+                  - text: 或者用通用 CLI 安装器（
+                  - link "vercel-labs/skills" [ref=e600] [cursor=pointer]:
+                    - /url: https://github.com/vercel-labs/skills
+                  - text: ，支持 55+ runtime）：
+                - generic [ref=e601]:
+                  - generic [ref=e602]: npx skills add alchaincyf/nuwa-skill
+                  - button "Copy code to clipboard" [ref=e604] [cursor=pointer]
+                - paragraph [ref=e608]:
+                  - text: 它会自动识别你当前的 runtime 并把 skill 放到正确目录。需要指定时加
+                  - code [ref=e609]: "-a claude-code"
+                  - text: /
+                  - code [ref=e610]: "-a codex"
+                  - text: /
+                  - code [ref=e611]: "-a cursor"
+                  - text: /
+                  - code [ref=e612]: "-a openclaw"
+                  - text: 等参数。
+                - generic [ref=e613]:
+                  - heading "方式二：手动安装" [level=3] [ref=e614]
+                  - 'link "Permalink: 方式二：手动安装" [ref=e615] [cursor=pointer]':
+                    - /url: "#方式二手动安装"
+                - group [ref=e618]:
+                  - generic "展开查看各 runtime 的 skills 目录" [ref=e619] [cursor=pointer]
+                - generic [ref=e620]:
+                  - heading "方式三：作为参考资料使用" [level=3] [ref=e621]
+                  - 'link "Permalink: 方式三：作为参考资料使用" [ref=e622] [cursor=pointer]':
+                    - /url: "#方式三作为参考资料使用"
+                - paragraph [ref=e625]:
+                  - text: 即使 runtime 不支持 Agent Skills 自动加载，你也可以直接把
+                  - code [ref=e626]: SKILL.md
+                  - text: 的内容粘贴进对话——它本质就是一份 markdown + YAML frontmatter。
+                - separator [ref=e627]
+                - generic [ref=e628]:
+                  - heading "使用" [level=3] [ref=e629]
+                  - 'link "Permalink: 使用" [ref=e630] [cursor=pointer]':
+                    - /url: "#使用"
+                - paragraph [ref=e633]: 装好后，告诉 agent：
+                - generic [ref=e634]:
+                  - code [ref=e636]: "> 蒸馏一个保罗·格雷厄姆 > 造一个张小龙的视角Skill > 帮我做一个段永平的Skill"
+                  - button "Copy code to clipboard" [ref=e638] [cursor=pointer]
+                - paragraph [ref=e642]: 造完之后直接调用：
+                - generic [ref=e643]:
+                  - code [ref=e645]: "> 用芒格的视角帮我分析这个投资决策 > 费曼会怎么解释量子计算？ > 切换到Naval，我在纠结三件事"
+                  - button "Copy code to clipboard" [ref=e647] [cursor=pointer]
+                - separator [ref=e651]
+                - generic [ref=e652]:
+                  - heading "女娲蒸馏了什么" [level=2] [ref=e653]
+                  - 'link "Permalink: 女娲蒸馏了什么" [ref=e654] [cursor=pointer]':
+                    - /url: "#女娲蒸馏了什么"
+                - paragraph [ref=e657]: 蒸馏各领域最强的人，需要提取比日常工作习惯更深的东西。女娲提取五层：
+                - table [ref=e659]:
+                  - rowgroup [ref=e660]:
+                    - row [ref=e661]:
+                      - columnheader "层次" [ref=e662]
+                      - columnheader "说明" [ref=e663]
+                  - rowgroup [ref=e664]:
+                    - row [ref=e665]:
+                      - cell [ref=e666]:
+                        - strong [ref=e667]: 怎么说话
+                      - cell "表达DNA——语气、节奏、用词偏好" [ref=e668]
+                    - row [ref=e669]:
+                      - cell [ref=e670]:
+                        - strong [ref=e671]: 怎么想
+                      - cell "心智模型、认知框架" [ref=e672]
+                    - row [ref=e673]:
+                      - cell [ref=e674]:
+                        - strong [ref=e675]: 怎么判断
+                      - cell "决策启发式" [ref=e676]
+                    - row [ref=e677]:
+                      - cell [ref=e678]:
+                        - strong [ref=e679]: 什么不做
+                      - cell "反模式、价值观底线" [ref=e680]
+                    - row [ref=e681]:
+                      - cell [ref=e682]:
+                        - strong [ref=e683]: 知道局限
+                      - cell "诚实边界" [ref=e684]
+                - paragraph [ref=e685]: 工作习惯可以靠流程文档传递，但让芒格和马斯克面对同一个问题做出不同判断的，是认知框架。女娲提取的是认知操作系统。
+                - generic [ref=e686]:
+                  - heading "诚实边界" [level=3] [ref=e687]
+                  - 'link "Permalink: 诚实边界" [ref=e688] [cursor=pointer]':
+                    - /url: "#诚实边界"
+                - paragraph [ref=e691]: 每个Skill都明确标注做不到什么：
+                - list [ref=e692]:
+                  - listitem [ref=e693]: 蒸馏不了直觉——框架能提取，灵感不能
+                  - listitem [ref=e694]: 捕捉不了突变——截止到调研时间的快照
+                  - listitem [ref=e695]: 公开表达 ≠ 真实想法——只能基于公开信息
+                - paragraph [ref=e696]:
+                  - strong [ref=e697]: 一个不告诉你局限在哪的Skill，不值得信任。
+                - separator [ref=e698]
+                - generic [ref=e699]:
+                  - heading "已蒸馏人物" [level=2] [ref=e700]
+                  - 'link "Permalink: 已蒸馏人物" [ref=e701] [cursor=pointer]':
+                    - /url: "#已蒸馏人物"
+                - paragraph [ref=e704]: 女娲已蒸馏了14位人物 + 1个主题。每个都是独立的、可直接安装使用的Skill，全部基于 Agent Skills 协议，可在 Claude Code / Codex / Cursor / OpenClaw / Hermes 等 runtime 通用：
+                - generic [ref=e705]:
+                  - heading "人物Skill" [level=3] [ref=e706]
+                  - 'link "Permalink: 人物Skill" [ref=e707] [cursor=pointer]':
+                    - /url: "#人物skill"
+                - table [ref=e711]:
+                  - rowgroup [ref=e712]:
+                    - row [ref=e713]:
+                      - columnheader "人物" [ref=e714]
+                      - columnheader "领域" [ref=e715]
+                      - columnheader "独立仓库" [ref=e716]
+                      - columnheader "一键安装（跨 runtime）" [ref=e717]
+                  - rowgroup [ref=e718]:
+                    - row [ref=e719]:
+                      - cell [ref=e720]:
+                        - text: 🔥
+                        - strong [ref=e721]: Paul Graham
+                      - cell "创业/写作/产品/人生哲学" [ref=e722]
+                      - cell [ref=e723]:
+                        - link "paul-graham-skill" [ref=e724] [cursor=pointer]:
+                          - /url: https://github.com/alchaincyf/paul-graham-skill
+                      - cell [ref=e725]:
+                        - code [ref=e726]: npx skills add alchaincyf/paul-graham-skill
+                    - row [ref=e727]:
+                      - cell [ref=e728]:
+                        - text: 🔥
+                        - strong [ref=e729]: 张一鸣
+                      - cell "产品/组织/全球化/人才" [ref=e730]
+                      - cell [ref=e731]:
+                        - link "zhang-yiming-skill" [ref=e732] [cursor=pointer]:
+                          - /url: https://github.com/alchaincyf/zhang-yiming-skill
+                      - cell [ref=e733]:
+                        - code [ref=e734]: npx skills add alchaincyf/zhang-yiming-skill
+                    - row [ref=e735]:
+                      - cell [ref=e736]:
+                        - text: 🔥
+                        - strong [ref=e737]: Karpathy
+                      - cell "AI/工程/教育/开源" [ref=e738]
+                      - cell [ref=e739]:
+                        - link "karpathy-skill" [ref=e740] [cursor=pointer]:
+                          - /url: https://github.com/alchaincyf/karpathy-skill
+                      - cell [ref=e741]:
+                        - code [ref=e742]: npx skills add alchaincyf/karpathy-skill
+                    - row [ref=e743]:
+                      - cell [ref=e744]:
+                        - text: 🔥
+                        - strong [ref=e745]: Ilya Sutskever
+                      - cell "AI安全/scaling/研究品味" [ref=e746]
+                      - cell [ref=e747]:
+                        - link "ilya-sutskever-skill" [ref=e748] [cursor=pointer]:
+                          - /url: https://github.com/alchaincyf/ilya-sutskever-skill
+                      - cell [ref=e749]:
+                        - code [ref=e750]: npx skills add alchaincyf/ilya-sutskever-skill
+                    - row [ref=e751]:
+                      - cell [ref=e752]:
+                        - text: 🔥
+                        - strong [ref=e753]: MrBeast
+                      - cell "内容创造/YouTube方法论" [ref=e754]
+                      - cell [ref=e755]:
+                        - link "mrbeast-skill" [ref=e756] [cursor=pointer]:
+                          - /url: https://github.com/alchaincyf/mrbeast-skill
+                      - cell [ref=e757]:
+                        - code [ref=e758]: npx skills add alchaincyf/mrbeast-skill
+                    - row [ref=e759]:
+                      - cell [ref=e760]:
+                        - text: 🔥
+                        - strong [ref=e761]: 特朗普
+                      - cell "谈判/权力/传播/行为预判" [ref=e762]
+                      - cell [ref=e763]:
+                        - link "trump-skill" [ref=e764] [cursor=pointer]:
+                          - /url: https://github.com/alchaincyf/trump-skill
+                      - cell [ref=e765]:
+                        - code [ref=e766]: npx skills add alchaincyf/trump-skill
+                    - row [ref=e767]:
+                      - cell [ref=e768]:
+                        - text: ⭐
+                        - strong [ref=e769]: 乔布斯
+                      - cell "产品/设计/战略" [ref=e770]
+                      - cell [ref=e771]:
+                        - link "steve-jobs-skill" [ref=e772] [cursor=pointer]:
+                          - /url: https://github.com/alchaincyf/steve-jobs-skill
+                      - cell [ref=e773]:
+                        - code [ref=e774]: npx skills add alchaincyf/steve-jobs-skill
+                    - row [ref=e775]:
+                      - cell [ref=e776]:
+                        - strong [ref=e777]: 马斯克
+                      - cell "工程/成本/第一性原理" [ref=e778]
+                      - cell [ref=e779]:
+                        - link "elon-musk-skill" [ref=e780] [cursor=pointer]:
+                          - /url: https://github.com/alchaincyf/elon-musk-skill
+                      - cell [ref=e781]:
+                        - code [ref=e782]: npx skills add alchaincyf/elon-musk-skill
+                    - row [ref=e783]:
+                      - cell [ref=e784]:
+                        - strong [ref=e785]: 芒格
+                      - cell "投资/多元思维/逆向思考" [ref=e786]
+                      - cell [ref=e787]:
+                        - link "munger-skill" [ref=e788] [cursor=pointer]:
+                          - /url: https://github.com/alchaincyf/munger-skill
+                      - cell [ref=e789]:
+                        - code [ref=e790]: npx skills add alchaincyf/munger-skill
+                    - row [ref=e791]:
+                      - cell [ref=e792]:
+                        - strong [ref=e793]: 费曼
+                      - cell "学习/教学/科学思维" [ref=e794]
+                      - cell [ref=e795]:
+                        - link "feynman-skill" [ref=e796] [cursor=pointer]:
+                          - /url: https://github.com/alchaincyf/feynman-skill
+                      - cell [ref=e797]:
+                        - code [ref=e798]: npx skills add alchaincyf/feynman-skill
+                    - row [ref=e799]:
+                      - cell [ref=e800]:
+                        - strong [ref=e801]: 纳瓦尔
+                      - cell "财富/杠杆/人生哲学" [ref=e802]
+                      - cell [ref=e803]:
+                        - link "naval-skill" [ref=e804] [cursor=pointer]:
+                          - /url: https://github.com/alchaincyf/naval-skill
+                      - cell [ref=e805]:
+                        - code [ref=e806]: npx skills add alchaincyf/naval-skill
+                    - row [ref=e807]:
+                      - cell [ref=e808]:
+                        - strong [ref=e809]: 塔勒布
+                      - cell "风险/反脆弱/不确定性" [ref=e810]
+                      - cell [ref=e811]:
+                        - link "taleb-skill" [ref=e812] [cursor=pointer]:
+                          - /url: https://github.com/alchaincyf/taleb-skill
+                      - cell [ref=e813]:
+                        - code [ref=e814]: npx skills add alchaincyf/taleb-skill
+                    - row [ref=e815]:
+                      - cell [ref=e816]:
+                        - strong [ref=e817]: 张雪峰
+                      - cell "教育选择/职业规划/阶层流动" [ref=e818]
+                      - cell [ref=e819]:
+                        - link "zhangxuefeng-skill" [ref=e820] [cursor=pointer]:
+                          - /url: https://github.com/alchaincyf/zhangxuefeng-skill
+                      - cell [ref=e821]:
+                        - code [ref=e822]: npx skills add alchaincyf/zhangxuefeng-skill
+                    - row [ref=e823]:
+                      - cell [ref=e824]:
+                        - strong [ref=e825]: 孙宇晨
+                      - cell "营销/注意力经济/叙事操控" [ref=e826]
+                      - cell [ref=e827]:
+                        - link "仓库内examples/" [ref=e828] [cursor=pointer]:
+                          - /url: /alchaincyf/nuwa-skill/blob/main/examples/sun-yuchen-perspective
+                      - cell [ref=e829]:
+                        - text: 复制
+                        - code [ref=e830]: examples/sun-yuchen-perspective/
+                        - text: 到skills目录
+                - generic [ref=e831]:
+                  - heading "主题Skill" [level=3] [ref=e832]
+                  - 'link "Permalink: 主题Skill" [ref=e833] [cursor=pointer]':
+                    - /url: "#主题skill"
+                - table [ref=e837]:
+                  - rowgroup [ref=e838]:
+                    - row [ref=e839]:
+                      - columnheader "主题" [ref=e840]
+                      - columnheader "领域" [ref=e841]
+                      - columnheader "独立仓库" [ref=e842]
+                      - columnheader "一键安装（跨 runtime）" [ref=e843]
+                  - rowgroup [ref=e844]:
+                    - row [ref=e845]:
+                      - cell [ref=e846]:
+                        - strong [ref=e847]: X导师
+                      - cell "X/Twitter运营全栈" [ref=e848]
+                      - cell [ref=e849]:
+                        - link "x-mentor-skill" [ref=e850] [cursor=pointer]:
+                          - /url: https://github.com/alchaincyf/x-mentor-skill
+                      - cell [ref=e851]:
+                        - code [ref=e852]: npx skills add alchaincyf/x-mentor-skill
+                - paragraph [ref=e853]: 人物Skill蒸馏一个人的思维方式；主题Skill蒸馏一个领域的方法论。每个仓库都包含完整的调研数据和效果示例对话。
+                - paragraph [ref=e854]:
+                  - text: 🧪
+                  - strong [ref=e855]: 保真度评分卡
+                  - text: ：15个官方Skill已全部通过独立双agent盲测（立场一致性/风格辨识度/边缘诚实度/来源透明度/结构完整度，方法论见
+                  - link "references/fidelity-scorecard.md" [ref=e856] [cursor=pointer]:
+                    - /url: /alchaincyf/nuwa-skill/blob/main/references/fidelity-scorecard.md
+                  - text: ），
+                  - strong [ref=e857]: 全员A级（≥85分）
+                  - text: 。各分数：MrBeast/纳瓦尔/塔勒布/乔布斯/Karpathy/Paul Graham/张雪峰 97 · 芒格/费曼/X导师 96 · 特朗普 95 · Ilya 94 · 张一鸣 93 · 孙宇晨 91 · 马斯克 89。完整评分卡见各skill目录内的
+                  - code [ref=e858]: FIDELITY.md
+                  - text: 。
+                - paragraph [ref=e859]: 想蒸馏不在列表里的人或主题？安装女娲，说「蒸馏一个XXX」就行。
+                - separator [ref=e860]
+                - generic [ref=e861]:
+                  - heading "贡献与社区" [level=2] [ref=e862]
+                  - 'link "Permalink: 贡献与社区" [ref=e863] [cursor=pointer]':
+                    - /url: "#贡献与社区"
+                - paragraph [ref=e866]: 女娲的生态由社区一起长大，但走两条不同的路：
+                - list [ref=e867]:
+                  - listitem [ref=e868]:
+                    - strong [ref=e869]:
+                      - code [ref=e870]: SKILL.md
+                      - text: 是核心资产，不接受外部PR改动
+                    - text: "。发现方法论的bug或改进点→开issue讨论，被采纳的想法由维护者实现并在commit中致谢（先例见PR #59）"
+                  - listitem [ref=e871]:
+                    - strong [ref=e872]:
+                      - text: 社区蒸馏的人物skill走
+                      - link "COMMUNITY.md" [ref=e873] [cursor=pointer]:
+                        - /url: /alchaincyf/nuwa-skill/blob/main/COMMUNITY.md
+                      - text: 索引
+                    - text: ：放你自己的仓库（star归你），跑一遍
+                    - link "保真度评分卡" [ref=e874] [cursor=pointer]:
+                      - /url: /alchaincyf/nuwa-skill/blob/main/references/fidelity-scorecard.md
+                    - text: 拿到B级以上，提一行PR即可收录
+                - paragraph [ref=e875]:
+                  - text: 完整规则见
+                  - link "CONTRIBUTING.md" [ref=e876] [cursor=pointer]:
+                    - /url: /alchaincyf/nuwa-skill/blob/main/CONTRIBUTING.md
+                  - text: 。社区已有的合集、多人格编排和主题应用，见
+                  - link "COMMUNITY.md" [ref=e877] [cursor=pointer]:
+                    - /url: /alchaincyf/nuwa-skill/blob/main/COMMUNITY.md
+                  - text: 。
+                - separator [ref=e878]
+                - generic [ref=e879]:
+                  - heading "达尔文.skill：让所有Skill持续进化" [level=2] [ref=e880]
+                  - 'link "Permalink: 达尔文.skill：让所有Skill持续进化" [ref=e881] [cursor=pointer]':
+                    - /url: "#达尔文skill让所有skill持续进化"
+                - link [ref=e885] [cursor=pointer]:
+                  - /url: https://github.com/alchaincyf/darwin-skill
+                  - img "达尔文.skill" [ref=e886]
+                - paragraph [ref=e887]:
+                  - text: 女娲造Skill，
+                  - strong [ref=e888]:
+                    - link "达尔文" [ref=e889] [cursor=pointer]:
+                      - /url: https://github.com/alchaincyf/darwin-skill
+                  - text: 让Skill进化。
+                - paragraph [ref=e890]: 受 Karpathy autoresearch 启发，达尔文.skill 用自主实验循环批量优化所有Skill：8维度评估、棘轮机制（只保留改进，自动回滚退步）、独立子agent评分。女娲的 Phase 5 双Agent精炼就内置了达尔文的评估体系，这也是女娲生成的Skill质量高的原因之一。
+                - generic [ref=e891]:
+                  - generic [ref=e892]: npx skills add alchaincyf/darwin-skill
+                  - button "Copy code to clipboard" [ref=e894] [cursor=pointer]
+                - separator [ref=e898]
+                - generic [ref=e899]:
+                  - heading "工作原理" [level=2] [ref=e900]
+                  - 'link "Permalink: 工作原理" [ref=e901] [cursor=pointer]':
+                    - /url: "#工作原理"
+                - paragraph [ref=e904]: 输入一个名字后，女娲做四件事：
+                - paragraph [ref=e905]:
+                  - strong [ref=e906]: 1. 六路并行采集
+                  - text: ——著作、播客/访谈、社交媒体、批评者视角、决策记录、人生时间线，6个Agent同时跑，各自存档。
+                - paragraph [ref=e907]:
+                  - strong [ref=e908]: 2. 三重验证提炼
+                  - text: ——一个观点要被收录为心智模型，必须：跨2+个领域出现过（不是随口一说）、能推断对新问题的立场（有预测力）、不是所有聪明人都会这么想（有排他性）。三个都过才收录。
+                - paragraph [ref=e909]:
+                  - strong [ref=e910]: 3. 构建Skill
+                  - text: ——3-7个心智模型 + 5-10条决策启发式 + 表达DNA + 价值观与反模式 + 诚实边界，写入SKILL.md。
+                - paragraph [ref=e911]:
+                  - strong [ref=e912]: 4. 质量验证
+                  - text: ——拿3个此人公开回答过的问题测试，方向一致才通过。再用1个他没讨论过的问题测试，Skill应该表现出适度不确定而非斩钉截铁。
+                - paragraph [ref=e913]:
+                  - text: 完整方法论在
+                  - code [ref=e914]: references/extraction-framework.md
+                  - text: 。
+                - separator [ref=e915]
+                - generic [ref=e916]:
+                  - heading "仓库结构" [level=2] [ref=e917]
+                  - 'link "Permalink: 仓库结构" [ref=e918] [cursor=pointer]':
+                    - /url: "#仓库结构"
+                - generic [ref=e921]:
+                  - code [ref=e923]: "nuwa-skill/ ├── SKILL.md # 女娲本体 ├── references/ │ ├── extraction-framework.md # 提炼方法论（想深入了解看这个） │ └── skill-template.md # 生成Skill的模板 └── examples/ # 13个人物 + 1个主题，含完整调研数据 ├── steve-jobs-perspective/ # ⭐ 乔布斯（含实战对话记录） ├── paul-graham-perspective/ # Paul Graham ├── zhang-yiming-perspective/ # 张一鸣 ├── andrej-karpathy-perspective/ # Karpathy ├── ilya-sutskever-perspective/ # Ilya Sutskever ├── trump-perspective/ # 特朗普 ├── mrbeast-perspective/ # MrBeast ├── elon-musk-perspective/ # 马斯克 ├── munger-perspective/ # 查理·芒格 ├── feynman-perspective/ # 费曼 ├── naval-perspective/ # Naval Ravikant ├── taleb-perspective/ # 塔勒布 └── x-mastery-mentor/ # X导师（主题Skill）"
+                  - button "Copy code to clipboard" [ref=e925] [cursor=pointer]
+                - paragraph [ref=e929]: 调研过程全透明。每个example都包含完整的调研文件，你可以看到信息怎么被收集、筛选、变成心智模型。乔布斯的示例还附带了一段完整的实战对话记录（聊AI硬件、OpenAI vs Anthropic、Apple破局），展示Skill在多轮深度对话中的表现。
+                - separator [ref=e930]
+                - generic [ref=e931]:
+                  - heading "背后的故事" [level=2] [ref=e932]
+                  - 'link "Permalink: 背后的故事" [ref=e933] [cursor=pointer]':
+                    - /url: "#背后的故事"
+                - paragraph [ref=e936]:
+                  - link "同事.skill" [ref=e937] [cursor=pointer]:
+                    - /url: https://github.com/titanwings/colleague-skill
+                  - text: 最近在GitHub爆火——把离职同事蒸馏成AI Skill，几天破5000星。它证明了一件事：蒸馏一个人是完全可行的。
+                - paragraph [ref=e938]: 既然我们有了蒸馏人的能力，为什么只蒸馏身边的同事？去蒸馏各领域最强的人。而且幸运的是，这些人通常留下了大量可以被蒸馏的材料——著作、演讲、访谈、社交媒体。这是对自己能力的极大补充。
+                - paragraph [ref=e939]: 我之前就一直在做类似的事，但蒸馏的不是同事，是芒格、费曼、Naval、马斯克、塔勒布这些人。今天把方法论开源了。
+                - paragraph [ref=e940]: 女娲不复制人。它提取认知操作系统。
+                - paragraph [ref=e941]:
+                  - strong [ref=e942]: 女娲（Nuwa）
+                  - text: ，中国神话里用泥土造人的女神。这里的泥土是公开信息，造出来的不是人，是一面镜子。
+                - separator [ref=e943]
+                - generic [ref=e944]:
+                  - heading "关于作者" [level=2] [ref=e945]
+                  - 'link "Permalink: 关于作者" [ref=e946] [cursor=pointer]':
+                    - /url: "#关于作者"
+                - paragraph [ref=e949]:
+                  - strong [ref=e950]: 花叔 Huashu
+                  - text: — AI Native Coder，独立开发者，代表作：小猫补光灯（AppStore 付费榜 Top1）
+                - table [ref=e952]:
+                  - rowgroup [ref=e953]:
+                    - row [ref=e954]:
+                      - columnheader "平台" [ref=e955]
+                      - columnheader "链接" [ref=e956]
+                  - rowgroup [ref=e957]:
+                    - row [ref=e958]:
+                      - cell "🌐 官网" [ref=e959]
+                      - cell [ref=e960]:
+                        - link "bookai.top" [ref=e961] [cursor=pointer]:
+                          - /url: https://bookai.top
+                        - text: ·
+                        - link "huasheng.ai" [ref=e962] [cursor=pointer]:
+                          - /url: https://www.huasheng.ai
+                    - row [ref=e963]:
+                      - cell "𝕏 Twitter" [ref=e964]
+                      - cell [ref=e965]:
+                        - link "@AlchainHust" [ref=e966] [cursor=pointer]:
+                          - /url: https://x.com/AlchainHust
+                    - row [ref=e967]:
+                      - cell "📺 B站" [ref=e968]
+                      - cell [ref=e969]:
+                        - link "花叔" [ref=e970] [cursor=pointer]:
+                          - /url: https://space.bilibili.com/14097567
+                    - row [ref=e971]:
+                      - cell "▶️ YouTube" [ref=e972]:
+                        - generic [ref=e973]: ▶️
+                        - text: YouTube
+                      - cell [ref=e974]:
+                        - link "@Alchain" [ref=e975] [cursor=pointer]:
+                          - /url: https://www.youtube.com/@Alchain
+                    - row [ref=e976]:
+                      - cell "📕 小红书" [ref=e977]
+                      - cell [ref=e978]:
+                        - link "花叔" [ref=e979] [cursor=pointer]:
+                          - /url: https://www.xiaohongshu.com/user/profile/5abc6f17e8ac2b109179dfdf
+                    - row [ref=e980]:
+                      - cell "💬 公众号" [ref=e981]
+                      - cell "微信搜「花叔」或扫码关注 ↓" [ref=e982]
+                - paragraph [ref=e983]:
+                  - link [ref=e984] [cursor=pointer]:
+                    - /url: /alchaincyf/nuwa-skill/blob/main/wechat-qrcode.jpg
+                    - img "公众号二维码" [ref=e985]
+                - generic [ref=e986]:
+                  - heading "许可证" [level=2] [ref=e987]
+                  - 'link "Permalink: 许可证" [ref=e988] [cursor=pointer]':
+                    - /url: "#许可证"
+                - paragraph [ref=e991]: MIT — 随便用，随便改，随便造。
+                - separator [ref=e992]
+                - generic [ref=e993]:
+                  - paragraph [ref=e994]:
+                    - strong [ref=e995]: 同事.skill
+                    - text: 蒸馏了人做什么。
+                    - strong [ref=e996]: 女娲
+                    - text: 蒸馏了人怎么想。
+                    - emphasis [ref=e997]: 你想蒸馏的下一个员工，何必是同事。
+                  - paragraph [ref=e998]:
+                    - text: MIT License ©
+                    - link "花叔 Huashu" [ref=e999] [cursor=pointer]:
+                      - /url: https://github.com/alchaincyf
+                - separator [ref=e1000]
+                - generic [ref=e1001]:
+                  - subscript [ref=e1002]: 作者的其他项目 · also by 花叔
+                  - paragraph [ref=e1003]:
+                    - link [ref=e1004] [cursor=pointer]:
+                      - /url: https://github.com/alchaincyf/fanbox
+                      - img "FanBox · Coding Agent 的驾驶舱" [ref=e1005]
+                - separator [ref=e1006]
+                - generic [ref=e1007]:
+                  - heading "English" [level=2] [ref=e1008]
+                  - 'link "Permalink: English" [ref=e1009] [cursor=pointer]':
+                    - /url: "#english"
+                - blockquote [ref=e1012]:
+                  - paragraph [ref=e1013]:
+                    - emphasis [ref=e1014]: "\"The next person you want to distill doesn't have to be a colleague.\""
+                - paragraph [ref=e1015]:
+                  - strong [ref=e1016]:
+                    - link "colleague-skill" [ref=e1017] [cursor=pointer]:
+                      - /url: https://github.com/titanwings/colleague-skill
+                  - text: proved that distilling a person into an AI skill is viable.
+                  - strong [ref=e1018]: Nuwa
+                  - text: "asks: why stop at colleagues? Distill the best minds in every field — Munger, Feynman, Musk, Naval — people who conveniently left mountains of distillable material behind."
+                - paragraph [ref=e1019]:
+                  - text: Nuwa is an
+                  - link "Agent Skill" [ref=e1020] [cursor=pointer]:
+                    - /url: https://agentskills.io
+                  - text: that extracts cognitive frameworks — mental models, decision heuristics, expression DNA — from any public figure into a runnable perspective skill. Works in Claude Code, Codex, Cursor, OpenClaw, Hermes Agent, CodeBuddy, Workbuddy, Gemini CLI, OpenCode, and 50+ skills-compatible runtimes.
+                - paragraph [ref=e1021]: Not role-playing. Cognitive architecture extraction.
+                - paragraph [ref=e1022]:
+                  - strong [ref=e1023]: Install
+                  - text: "(cross-runtime, auto-detects your agent):"
+                  - code [ref=e1024]: npx skills add alchaincyf/nuwa-skill
+                - paragraph [ref=e1025]:
+                  - strong [ref=e1026]: How it works
+                  - text: ": Input a name → 6 parallel research agents → 40+ primary sources → triple-verified mental models → quality-validated SKILL.md"
+                - paragraph [ref=e1027]:
+                  - strong [ref=e1028]: 13 person skills + 1 topic skill included
+                  - text: — all with full research data. The Jobs example includes a complete multi-turn conversation demo.
+                - paragraph [ref=e1029]: See the Chinese README above for live examples and methodology.
+        - generic [ref=e1033]:
+          - generic [ref=e1036]:
+            - heading "About" [level=2] [ref=e1037]
+            - paragraph [ref=e1038]: 你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.
+            - heading "Resources" [level=3] [ref=e1039]
+            - link "Readme" [ref=e1041] [cursor=pointer]:
+              - /url: "#readme-ov-file"
+            - heading "License" [level=3] [ref=e1044]
+            - link "MIT license" [ref=e1046] [cursor=pointer]:
+              - /url: "#MIT-1-ov-file"
+            - heading "Contributing" [level=3] [ref=e1049]
+            - link "Contributing" [ref=e1051] [cursor=pointer]:
+              - /url: "#contributing-ov-file"
+            - link "Activity" [ref=e1055] [cursor=pointer]:
+              - /url: /alchaincyf/nuwa-skill/activity
+            - heading "Stars" [level=3] [ref=e1058]
+            - generic [ref=e1060]:
+              - strong [ref=e1063]: 28.2k
+              - text: stars
+            - heading "Watchers" [level=3] [ref=e1064]
+            - generic [ref=e1066]:
+              - strong [ref=e1069]: "91"
+              - text: watching
+            - heading "Forks" [level=3] [ref=e1070]
+            - link [ref=e1072] [cursor=pointer]:
+              - /url: /alchaincyf/nuwa-skill/forks
+              - strong [ref=e1075]: 4k
+              - text: forks
+            - link "Report repository" [ref=e1077] [cursor=pointer]:
+              - /url: /contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Falchaincyf%2Fnuwa-skill&report=alchaincyf+%28user%29
+          - generic [ref=e1079]:
+            - heading [level=2] [ref=e1080]:
+              - link "Releases" [ref=e1081] [cursor=pointer]:
+                - /url: /alchaincyf/nuwa-skill/releases
+            - generic [ref=e1082]: No releases published
+          - generic [ref=e1084]:
+            - heading [level=2] [ref=e1085]:
+              - link "Packages" [ref=e1086] [cursor=pointer]:
+                - /url: /users/alchaincyf/packages?repo_name=nuwa-skill
+            - generic [ref=e1087]: No packages published
+          - generic [ref=e1089]:
+            - heading [level=2] [ref=e1090]:
+              - link "Contributors 2" [ref=e1091] [cursor=pointer]:
+                - /url: /alchaincyf/nuwa-skill/graphs/contributors
+                - text: Contributors
+                - generic "2" [ref=e1092]
+            - list [ref=e1093]:
+              - listitem [ref=e1094]:
+                - link [ref=e1095] [cursor=pointer]:
+                  - /url: https://github.com/alchaincyf
+                  - img "@alchaincyf" [ref=e1096]
+                - link [ref=e1098] [cursor=pointer]:
+                  - /url: https://github.com/alchaincyf
+                  - strong [ref=e1099]: alchaincyf
+                  - text: 花叔
+              - listitem [ref=e1100]:
+                - link [ref=e1101] [cursor=pointer]:
+                  - /url: https://github.com/claude
+                  - img "@claude" [ref=e1102]
+                - link [ref=e1104] [cursor=pointer]:
+                  - /url: https://github.com/claude
+                  - strong [ref=e1105]: claude
+                  - text: Claude
+          - generic [ref=e1107]:
+            - heading "Languages" [level=2] [ref=e1108]
+            - list [ref=e1113]:
+              - listitem [ref=e1114]:
+                - link "Python 88.9%" [ref=e1115] [cursor=pointer]:
+                  - /url: /alchaincyf/nuwa-skill/search?l=python
+                  - generic [ref=e1118]: Python
+                  - generic [ref=e1119]: 88.9%
+              - listitem [ref=e1120]:
+                - link "Shell 11.1%" [ref=e1121] [cursor=pointer]:
+                  - /url: /alchaincyf/nuwa-skill/search?l=shell
+                  - generic [ref=e1124]: Shell
+                  - generic [ref=e1125]: 11.1%
+  - contentinfo [ref=e1127]:
+    - heading "Footer" [level=2] [ref=e1128]
+    - generic [ref=e1129]:
+      - generic [ref=e1130]:
+        - link "GitHub Homepage" [ref=e1131] [cursor=pointer]:
+          - /url: https://github.com
+        - generic [ref=e1134]: © 2026 GitHub, Inc.
+      - navigation "Footer" [ref=e1135]:
+        - heading "Footer navigation" [level=3] [ref=e1136]
+        - list "Footer navigation" [ref=e1137]:
+          - listitem [ref=e1138]:
+            - link "Terms" [ref=e1139] [cursor=pointer]:
+              - /url: https://docs.github.com/site-policy/github-terms/github-terms-of-service
+          - listitem [ref=e1140]:
+            - link "Privacy" [ref=e1141] [cursor=pointer]:
+              - /url: https://docs.github.com/site-policy/privacy-policies/github-privacy-statement
+          - listitem [ref=e1142]:
+            - link "Security" [ref=e1143] [cursor=pointer]:
+              - /url: https://github.com/security
+          - listitem [ref=e1144]:
+            - link "Status" [ref=e1145] [cursor=pointer]:
+              - /url: https://www.githubstatus.com/
+          - listitem [ref=e1146]:
+            - link "Community" [ref=e1147] [cursor=pointer]:
+              - /url: https://github.community/
+          - listitem [ref=e1148]:
+            - link "Docs" [ref=e1149] [cursor=pointer]:
+              - /url: https://docs.github.com/
+          - listitem [ref=e1150]:
+            - link "Contact" [ref=e1151] [cursor=pointer]:
+              - /url: https://support.github.com?tags=dotcom-footer
+          - listitem [ref=e1152]:
+            - button "Manage cookies" [ref=e1154] [cursor=pointer]
+          - listitem [ref=e1155]:
+            - button "Do not share my personal information" [ref=e1157] [cursor=pointer]

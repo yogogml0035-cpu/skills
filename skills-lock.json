@@ -67,6 +67,12 @@
       "skillPath": "skills/langchain-dev-guide/SKILL.md",
       "computedHash": "c34719aa0a5bb371a56e63ef3d85110929d326ad1bd53a62d66644b0e5d008ae"
     },
+    "langsmith-trace": {
+      "source": "ob-labs/agentseek",
+      "sourceType": "github",
+      "skillPath": "skills/langsmith-trace/SKILL.md",
+      "computedHash": "e4d2d4f9b3d50ca409c9923022be04ea22562e662935af7f3d75ccc649f90c91"
+    },
     "llm-wiki": {
       "source": "Ar9av/obsidian-wiki",
       "sourceType": "github",
