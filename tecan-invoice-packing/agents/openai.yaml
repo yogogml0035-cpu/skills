@@ -1,4 +1,0 @@
-interface:
-  display_name: "帝肯发票箱单"
-  short_description: "根据帝肯订单、信息表与空运单生成标准进口发票箱单 Excel"
-  default_prompt: "使用 $tecan-invoice-packing 依据我上传的帝肯订单、信息表和空运单 PDF 生成进口发票箱单 Excel。"

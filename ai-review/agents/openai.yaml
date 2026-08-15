@@ -1,4 +1,0 @@
-interface:
-  display_name: "AI Review"
-  short_description: "审查本地代码并将可复用教训沉淀到 AGENTS.md"
-  default_prompt: "使用 $ai-review 审查当前工作区变更，并将已确认的可复用经验沉淀到合适的 AGENTS.md。"

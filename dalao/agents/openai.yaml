@@ -1,4 +1,0 @@
-interface:
-  display_name: "大佬"
-  short_description: "用AI时代判断力审视产品商业工程与系统控制"
-  default_prompt: "Use $dalao to examine this AI product decision with judgment, business logic, and controllability."
